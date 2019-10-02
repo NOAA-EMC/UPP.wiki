@@ -6,5 +6,6 @@ Welcome to the EMC_post wiki!
 * Add your changes in feature branch and test it. And make sure your feature branch sync with latest changes in branch develop at original repository(NOAA-EMC/EMC_post).
 * Use pull request to submit the changes in your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/articles/about-pull-requests) for how do it.
-* Delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork. 
+* Delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork.  
+  See [here](https://help.github.com/en/articles/syncing-a-fork) for how to do it.
 
