@@ -12,4 +12,4 @@ Welcome to the EMC_post wiki!
 # Update your branch at your fork with branch develop at original repository
 * Enter the local clone of your fork
 * checkout your feature branch 
-`git checkout your_branch`
+ `git checkout your_branch`
