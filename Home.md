@@ -10,3 +10,6 @@ Welcome to the EMC_post wiki!
   See [here](https://help.github.com/en/articles/syncing-a-fork) for how to do it.
 
 # Update your branch at your fork with branch develop at original repository
+* Enter the local clone of your fork
+* checkout your feature branch
+`git checkout your_branch`
