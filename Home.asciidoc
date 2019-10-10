@@ -9,3 +9,5 @@ Welcome to the EMC_post wiki!
 * After your pull request is finished at original repository, delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork.  
   See [here](https://help.github.com/en/articles/syncing-a-fork) for how to do it.
 
+# Update your branch at your fork with branch develop at original repository
++ee+
