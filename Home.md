@@ -13,7 +13,7 @@ Welcome to the EMC_post wiki!
 * Enter the clone of your fork
 * checkout your feature branch   
  `>git checkout your_branch`
-* Add upstream and sync
+* Add upstream and sync  
  `>git remote add upstream git@github.com:NOAA-EMC/EMC_post.git `  
  `> git fetch upstream`  
  `>git merge upstream/develop`  
