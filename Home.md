@@ -2,13 +2,13 @@ Welcome to the EMC_post wiki!
 # UPP code management
 * Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
-* Under your UPP fork, create a feature branch off the branch "develop" which is main development branch  
-* Add your changes in feature branch and test it. And make sure your feature branch sync with latest changes in branch develop at original repository(NOAA-EMC/EMC_post).
+* Under your UPP fork, create a feature branch off the branch "develop" which is main development branch.  
+* Add your changes in the feature branch and test it. And make sure your feature branch sync with latest changes in branch develop at original repository(NOAA-EMC/EMC_post).
 * Open an new issue at https://vlab.ncep.noaa.gov/redmine/projects/emc-post/issues and briefly document your changes.
 * Use pull request to submit the changes in your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/articles/about-pull-requests) for how do it.
-* Notify UPP code manager Wen Meng (wen.meng@noaa.gov) or Hui-ya Chuang (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merging your changes into the branch "develop" at original repository (https://github.com/NOAA-EMC/EMC_post)
-* After your pull request is finished at original repository, delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork.  
+* Notify UPP code manager Wen Meng (wen.meng@noaa.gov) or Hui-ya Chuang (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
+* After your pull request is finished at original repository, delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork for future development.  
   See [here](https://help.github.com/en/articles/syncing-a-fork) for how to do it.
 
 # Update your branch at your fork with branch develop at original repository
