@@ -3,7 +3,7 @@ Welcome to the EMC_post wiki!
 * Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
 * Under your UPP fork, create a feature branch off the branch "develop" which is main development branch.  
-  `>git clone git@github.com:your_github_account/EMC_post.git`
+  `>git clone git@github.com:your_github_account/EMC_post.git` 
   `>git checkout -b your_feature_branch`
 * Add your changes in the feature branch and test it. And make sure your feature branch sync with latest changes in branch develop at original repository(NOAA-EMC/EMC_post).
 * Open an new issue at https://vlab.ncep.noaa.gov/redmine/projects/emc-post/issues and briefly document your changes.
