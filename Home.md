@@ -1,6 +1,6 @@
 Welcome to the EMC_post wiki!
 ##### Table of Contents
-[UPP code management](#UPP code management)
+[UPP code management](#upp-code-management)
 # UPP code management
 * Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
