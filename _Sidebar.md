@@ -1,2 +1,1 @@
-Home
-[Home][home]
+[[Home]]
