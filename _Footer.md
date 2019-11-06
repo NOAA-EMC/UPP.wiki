@@ -1,2 +1,2 @@
 # My menu
-* {home][home]
+* [Home][home]
