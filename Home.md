@@ -4,9 +4,11 @@ Welcome to the EMC_post wiki!
 * Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
 * Under your UPP fork, create a feature branch off the branch "develop" which is main development branch.  
-  `>git clone git@github.com:your_github_account/EMC_post.git`     
-  `>git checkout -b your_feature_branch`  
-  `>git push -u origin your_feature_branch `   
+  ```
+  >git clone git@github.com:your_github_account/EMC_post.git     
+  >git checkout -b your_feature_branch  
+  >git push -u origin your_feature_branch  
+  ```  
 
 * Add your changes in the feature branch and test it. And make sure your feature branch sync with latest changes in branch develop at original repository(NOAA-EMC/EMC_post).  
    See [Here](https://github.com/NOAA-EMC/EMC_post/wiki#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to sync
@@ -20,9 +22,14 @@ Welcome to the EMC_post wiki!
 # Update your branch at your fork with branch develop at original repository
 * Enter the clone of your fork
 * checkout your feature branch   
- `>git checkout your_branch`
+ ```
+  >git checkout your_branch
+ ```
 * Add upstream and sync  
- `>git remote add upstream git@github.com:NOAA-EMC/EMC_post.git `  
- `> git fetch upstream`  
- `>git merge upstream/develop`  
- `>git push origin`
+ ```
+  >git remote add upstream git@github.com:NOAA-EMC/EMC_post.git   
+  > git fetch upstream  
+  >git merge upstream/develop  
+  >git push origin  
+  ```
+
