@@ -1,1 +1,21 @@
-Building UPP
+# Prerequisite libraries from NCEPLIBS
+
+Library name | source       | version
+------------ | -------------|--------
+bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.0.3 | 
+SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.0.3
+w3nco | https://github.com/NOAA-EMC/NCEPLIBS-w3nco | 2.0.7
+w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.3.1
+nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.2.4
+g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.1.1
+g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.5.1
+wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.1.1
+
+## Libraries from the third party
+Library name | source       | version| 
+------------ | -------------|--------
+crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.2.6, 2.2.5
+NetCDF | https://www.unidata.ucar.edu/downloads/netcdf/index.jsp | 4.5.0, 4.6.1, 4.6.3, 4.7.0
+jasper | https://github.com/mdadams/jasper | 1.900.1
+zlib | https://github.com/madler/zlib |1.2.11
+libpng | http://www.libpng.org/pub/png/libpng.html | 1.2.44
