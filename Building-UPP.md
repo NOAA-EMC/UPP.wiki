@@ -10,6 +10,7 @@ nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.2.4
 g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.1.1
 g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.5.1
 wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.1.1
+sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.1.0
 
 ## Libraries from the third party
 Library name | source       | version| 
