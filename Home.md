@@ -5,7 +5,8 @@ The EMC_post repository contains source code and supporting files for the Unifie
 This wiki is a work in progress; more information will be added as time allows.  
 
 ## Documentation and User Support
-A general information Users Guide is available at: https://upp.readthedocs.io/en/latest/.  _[This is a work in progress.]_
+A general information Users Guide is available at: https://upp.readthedocs.io/en/latest/.  
+_[This is a work in progress.]_
 
 For more information about DTC community releases, please visit the DTC UPP User's Page at: https://dtcenter.org/community-code/unified-post-processor-upp, where you can find detailed information about the community version of UPP, download information, online tutorials and users guides, as well as user support. 
 
