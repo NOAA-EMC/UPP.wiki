@@ -4,6 +4,12 @@ The EMC_post repository contains source code and supporting files for the Unifie
 
 This wiki is a work in progress; more information will be added as time allows.  
 
+## Building UPP
+Please see the Building UPP page
+
+## Contributing Code or Bugs
+Please see the Code Management page
+
 ## Documentation and User Support
 A general information Users Guide is available at: https://upp.readthedocs.io/en/latest/.  
 _[This is a work in progress.]_
