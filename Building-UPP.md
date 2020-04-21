@@ -15,7 +15,7 @@ sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.1.0
 ## Libraries from the third party
 Library name | source       | version| 
 ------------ | -------------|--------
-crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.2.6, 2.2.5
+crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.3.0
 NetCDF | https://www.unidata.ucar.edu/downloads/netcdf/index.jsp | 4.5.0, 4.6.1, 4.6.3, 4.7.0
 jasper | https://github.com/mdadams/jasper | 1.900.1
 zlib | https://github.com/madler/zlib |1.2.11
