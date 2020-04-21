@@ -13,7 +13,7 @@ g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.5.1
 wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.1.1
 sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.1.0
 
-* **the third party**
+* **The Third Party**
 
 Library name | source       | version| 
 ------------ | -------------|--------
