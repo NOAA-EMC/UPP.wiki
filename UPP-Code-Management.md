@@ -1,11 +1,11 @@
 # Code Mangers
-* NCEP production suite implementation branch - **develop**:
+* NCEP production suite implementation branch - **develop**:  
   Wen Meng(Wen.Meng@noaa.gov), Hui-ya Chuang(Hui-ya.Chuang@noaa.gov)
-* DTC community branch - **DTC_post**: 
+* DTC community branch - **DTC_post**:  
   Kate Fossell(fossell@ucar.edu)
-* UFS release branch - **release/public-v***: 
+* UFS release branch - **release/public-v***:  
   Kate Fossell(fossell@ucar.edu), Wen Meng(Wen.Meng@noaa.gov)
-* HWRF implementation branch - **HWRF**:
+* HWRF implementation branch - **HWRF**:  
   Zhan Zhang(zhan.zhang@noaa.gov), Bin Liu(Bin.Liu@noaa.gov)
 
 
