@@ -1,3 +1,8 @@
+# Code Mangers
+* NCEP production suite implementation branch **develop**: Wen Meng (Wen.Meng@noaa.gov), Hui-ya Chuang (Hui-ya.Chuang@noaa.gov)
+* DTC community branch **DTC_post**: Kate Fossell (fossell@ucar.edu)
+* UFS release branch **release/public-v***: Kate Fossell (fossell@ucar.edu), Wen Meng(Wen.Meng@noaa.gov)
+
 
 # UPP code management
 * Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
