@@ -1,4 +1,5 @@
-# Prerequisite libraries from NCEPLIBS
+# Prerequisite libraries from 
+* NCEPLIBS
 
 Library name | source       | version
 ------------ | -------------|--------
@@ -12,7 +13,7 @@ g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.5.1
 wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.1.1
 sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.1.0
 
-## Libraries from the third party
+* the third party
 Library name | source       | version| 
 ------------ | -------------|--------
 crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.3.0
