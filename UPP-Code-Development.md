@@ -9,7 +9,7 @@
   Zhan Zhang(zhan.zhang@noaa.gov), Bin Liu(Bin.Liu@noaa.gov)
 
 
-# Contribute changes in UPP
+# Contribute changes in UPP main development branch develop
 * Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
 * Under your UPP fork, create a feature branch off the branch "develop" which is main development branch.  
