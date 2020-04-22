@@ -21,7 +21,7 @@
 
 * Add your changes in the feature branch and commit.
 * Open a new issue at https://github.com/NOAA-EMC/EMC_post/issues and briefly document your changes.
-* Sync your feature branch with latest changes in branch develop at original repository.
+* Sync your feature branch with latest changes in branch develop at original repository.  
   See [here](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
 * Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
