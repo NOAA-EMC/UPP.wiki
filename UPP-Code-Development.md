@@ -22,6 +22,8 @@
 * Add your changes in the feature branch and test it. And make sure your feature branch sync with latest changes in branch develop at original repository(NOAA-EMC/EMC_post).  
    See [Here](https://github.com/NOAA-EMC/EMC_post/wiki#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to sync
 * Open an new issue at https://github.com/NOAA-EMC/EMC_post/issues and briefly document your changes.
+* Sync the latest updates in branch develop from original repository.
+  See [here]
 * Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/articles/about-pull-requests) for how do it.
 * Notify UPP code manager Wen Meng (wen.meng@noaa.gov) or Hui-ya Chuang (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
