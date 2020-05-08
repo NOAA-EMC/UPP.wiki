@@ -44,7 +44,7 @@
 * Add upstream and sync  
  ```
   >git remote add upstream git@github.com:NOAA-EMC/EMC_post.git   
-  > git fetch upstream  
+  >git fetch upstream  
   >git merge upstream/develop  
   >git push origin  
   ```
