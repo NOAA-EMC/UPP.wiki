@@ -10,9 +10,9 @@
 
 
 # Contribute changes in UPP main development branch develop
-* Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
+1. Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
-* Under your UPP fork, create a feature branch off the branch "develop" at the original repos.  
+2. Under your UPP fork, create a feature branch off the branch "develop" at the original repos.  
   ```
   >git clone git@github.com:your_github_account/EMC_post.git 
   >git remote add upstream git@github.com:NOAA-EMC/EMC_post.git  
@@ -23,14 +23,14 @@
   >git push -u origin your_feature_branch  
   ```  
 
-* Add your changes in the feature branch and commit.
-* Open a new issue at https://github.com/NOAA-EMC/EMC_post/issues and briefly document your changes.
-* Sync your feature branch with latest changes in branch develop at original repository.  
+3. Add your changes in the feature branch and commit.
+4. Open a new issue at https://github.com/NOAA-EMC/EMC_post/issues and briefly document your changes.
+5. Sync your feature branch with latest changes in branch develop at original repository.  
   See [here](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
-* Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
+6. Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
-* Notify UPP code manager Wen Meng (wen.meng@noaa.gov) or Hui-ya Chuang (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
-* After your pull request is finished at original repository, delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork for future development.  
+7. Notify UPP code manager Wen Meng (wen.meng@noaa.gov) or Hui-ya Chuang (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
+8. After your pull request is finished at original repository, delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork for future development.  
   See [here](https://help.github.com/en/articles/syncing-a-fork) for how to do it.
 
 # Update your branch at your fork with branch develop at original repository
