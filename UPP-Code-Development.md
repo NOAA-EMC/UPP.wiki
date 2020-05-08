@@ -1,5 +1,5 @@
 # Code Mangers
-* NCEP production suite implementation branches - **develop**, **master**, gfs(gefs)_V*_release:  
+* NCEP production suite implementation branches - **develop**, **master**, release/gefs(gfs)*:  
   Wen Meng(Wen.Meng@noaa.gov), Hui-ya Chuang(Hui-ya.Chuang@noaa.gov)
 * DTC community branch - **DTC_post**:  
   Kate Fossell(fossell@ucar.edu)
