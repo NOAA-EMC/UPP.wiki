@@ -12,9 +12,13 @@
 # Contribute changes in UPP main development branch develop
 * Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
-* Under your UPP fork, create a feature branch off the branch "develop" which is main development branch.  
+* Under your UPP fork, create a feature branch off the branch "develop" at the original repos.  
   ```
-  >git clone git@github.com:your_github_account/EMC_post.git     
+  >git clone git@github.com:your_github_account/EMC_post.git 
+  >git remote add upstream git@github.com:NOAA-EMC/EMC_post.git  
+  >git remote -v
+  >git fetch upstream
+  >git checkout upstream/develop
   >git checkout -b your_feature_branch  
   >git push -u origin your_feature_branch  
   ```  
