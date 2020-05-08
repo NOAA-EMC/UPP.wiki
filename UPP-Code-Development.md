@@ -30,8 +30,7 @@
 6. Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
 7. Notify UPP code manager Wen Meng (wen.meng@noaa.gov) or Hui-ya Chuang (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
-8. After your pull request is finished at original repository, delete your feature branch and sync the new commit in branch develop at original repository to the branch develop at your fork for future development.  
-  See [here](https://help.github.com/en/articles/syncing-a-fork) for how to do it.
+8. After your pull request is merged at original repository, delete your feature branch. You may repeat step 2) to 8) for your next development. 
 
 # Update your branch at your fork with branch develop at original repository
 * Clone your UPP fork
