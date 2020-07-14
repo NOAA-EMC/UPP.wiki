@@ -1,5 +1,5 @@
-* **07/09/2020**
-The tag upp_gfsv16_release.v1.0.10 was created from branch release/gfs_v16 at @79c3aa7 for GFS V16 implementation. This tag is also used for installing post/8.0.10 library.
+* **07/12/2020**
+The tag upp_gfsv16_release.v1.0.10 was created from branch release/gfs_v16 at @f4977a23 for GFS V16 implementation. This tag is also used for installing post/8.0.10 library.
 
 * **06/19/2020**  
 The tag upp_gfsv16_release.v1.0.9 was created from branch release/gfs_v16 at @35daf5 for GFS V16 implementation. This tag is also used for installing post/8.0.9 library.
