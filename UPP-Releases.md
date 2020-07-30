@@ -1,3 +1,6 @@
+* **07/30/2020**  
+The tag upp_gfsv16_release was created from branch release/gfs_v16 at @58690e6 for GFS V16 implementation.
+
 * **07/29/2020**  
 The tag gefs.v12.0.1 was created from branch release/gefs_v12 at @5e88e06 for GEFS V12 implementation.
 
