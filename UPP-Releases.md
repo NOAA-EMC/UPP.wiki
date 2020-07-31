@@ -1,8 +1,8 @@
+* **07/31/2020**  
+The tag gefs_v12.0.1 was created from branch release/gefs_v12 at @a5fef2 for GEFS V12 implementation.
+
 * **07/30/2020**  
 The tag upp_gfsv16_release was created from branch release/gfs_v16 at @58690e6 for GFS V16 implementation.
-
-* **07/29/2020**  
-The tag gefs.v12.0.1 was created from branch release/gefs_v12 at @5e88e06 for GEFS V12 implementation.
 
 * **07/12/2020**
 The tag upp_gfsv16_release.v1.0.10 was created from branch release/gfs_v16 at @f4977a23 for GFS V16 implementation. This tag is also used for installing post/8.0.10 library.
