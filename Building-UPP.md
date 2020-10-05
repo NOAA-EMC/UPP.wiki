@@ -6,7 +6,7 @@ Library name | source       | version
 bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.0.3 | 
 SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.0.3
 w3nco | https://github.com/NOAA-EMC/NCEPLIBS-w3nco | 2.0.7
-w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.3.1
+w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.4.0
 nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.2.4
 g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.1.1
 g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.5.1
