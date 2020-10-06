@@ -1,3 +1,21 @@
+* **09/30/2020**
+The tag upp_gfsv16_release.v1.1.0 was created from branch release/gfs_16 at @cea5458 for GFS V16 implementation. This tag is also used for installing upp/8.0.11 library.
+
+* **09/22/2020**
+The tag upp_gfsv16_release.v1.0.16 was created from branch release/gfs_16 at @7ba61eb for GFS V16 implementation.
+
+* **09/17/2020**
+The tag upp_gfsv16_release.v1.0.15 was created from branch release/gfs_16 at @8cc2cc7 for GFS V16 implementation.
+
+* **09/14/2020**
+The tag upp_gfsv16_release.v1.0.14 was created from branch release/gfs_16 at @06bc0e for GFS V16 implementation.
+
+* **08/27/2020**
+The tag upp_gfsv16_release.v1.0.13 was created from branch release/gfs_16 at @2643655 for GFS V16 implementation.
+
+* **08/26/2020**
+The tag upp_gfsv16_release.v1.0.12 was created from branch release/gfs_16 at @ab31c66 for GFS V16 implementation.
+
 * **08/17/2020**  
 The tag upp_gfsv16_release.v1.0.11 was created from branch release/gfs_v16 at @933f52e for GFS V16 implementation.
 
