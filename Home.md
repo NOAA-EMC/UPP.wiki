@@ -1,4 +1,4 @@
-# Welcome to the EMC_post wiki!
+# Welcome to the UPP wiki!
 
 The EMC_post repository contains source code and supporting files for the Unified Post Processor (UPP).  UPP is used operationally at EMC for numerous weather model applications (e.g. GFS, GEFS, HAFS).  A community version is also supported and distributed via the Developmental Testbed Center (DTC).  
 
