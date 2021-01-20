@@ -4,8 +4,9 @@ Starting at the commit b267dd9, the feature of building standalone UPP with prer
 ```
 >git submodule update --init CMakeModules
 >cd tests
->compile_upp.sh
+>./compile_upp.sh
 ```
+The executable upp.x is under exec/ and upp lib file libupp.a and relevant include files are under tests/install/lib and tests/install/inlcude. 
 
 ## Prerequisite libraries from 
 * **NCEPLIBS**
