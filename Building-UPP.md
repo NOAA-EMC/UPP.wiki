@@ -1,4 +1,12 @@
- 
+## Build standalone UPP via cmake
+***
+Starting at the commit b267dd9, the feature of building standalone UPP with prerequisite libraries from the hpc-stack via cmake is available in develop branch. The UPP users can check out branch develop and build UPP executable or upp lib on WCOSS-Dell, WCOSS-Cray, Hera, Orion and Jet.
+```
+>git submodule update --init CMakeModules
+>cd tests
+>compile_upp.sh
+```
+
 ## Prerequisite libraries from 
 * **NCEPLIBS**
 
@@ -24,3 +32,5 @@ HDF5-parallel |  | 1.10.6
 jasper | https://github.com/mdadams/jasper | 1.900.1
 zlib | https://github.com/madler/zlib |1.2.11
 libpng | http://www.libpng.org/pub/png/libpng.html | 1.2.44
+
+***
