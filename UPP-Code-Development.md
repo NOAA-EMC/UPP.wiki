@@ -50,4 +50,5 @@
   >git merge upstream/develop  
   >git push origin  
   ```
-
+# Add a new variable in UPP
+  Please see here for the user guide of adding a new variable in UPP
