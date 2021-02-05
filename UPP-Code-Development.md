@@ -51,4 +51,4 @@
   >git push origin  
   ```
 # Add a new variable in UPP
-  Please see here for the user guide of adding a new variable in UPP
+  Please see [here](https://docs.google.com/document/d/1r2BQtAI33S_zCDh6Ko-aFW0kO79MYILspW31Bw4zE60/edit) for the user guide of adding a new variable in UPP
