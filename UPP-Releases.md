@@ -1,3 +1,6 @@
+* **03/04/2021**
+The tag upp-v9.0.0 was created from branch release/public-v2 at @e5e25b7. This tag can be used for community standalone applications and is also used for UFS SRW v1.0.0 release.
+
 * **09/30/2020**
 The tag upp_gfsv16_release.v1.1.0 was created from branch release/gfs_16 at @cea5458 for GFS V16 implementation. This tag is also used for installing upp/8.0.11 library.
 
