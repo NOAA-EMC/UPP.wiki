@@ -1,4 +1,4 @@
-## Build standalone UPP via cmake
+## Build standalone UPP from develop branch via cmake
 ***
 Starting at the commit b267dd9, the feature of building standalone UPP with prerequisite libraries from the hpc-stack via cmake is available in develop branch. The UPP users can check out branch develop and build UPP executable or upp lib on WCOSS-Dell, WCOSS-Cray, Hera, Orion and Jet.
 ```
@@ -35,3 +35,7 @@ zlib | https://github.com/madler/zlib |1.2.11
 libpng | http://www.libpng.org/pub/png/libpng.html | 1.2.44
 
 ***
+## Build latest public UPP version via cmake
+These procedures can be used to build the latest public release of UPP from scratch on non-NOAA platforms as well as NOAA platforms. 
+Details on the installation can be found:
+https://upp.readthedocs.io/en/latest/Installation.html
