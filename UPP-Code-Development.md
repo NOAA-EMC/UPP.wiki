@@ -58,7 +58,7 @@ Procedures are similar to those for develop branch above, but with key changes t
 6. Run the UPP regression tests at least one UPP supported NOAA platform. 
   See [here](https://docs.google.com/document/d/1gtk1DBxEa9GsaWbxrxtB4Ot7U_lNIHjLXaU2F6FyD7M/edit) for how to run. If you do not have access to a NOAA HPC, please contact branch code manager. <br>
 
-7. If you have access to NOAA’s Hera or NCAR’s Cheyenne, developers have the option to use the DTC regression testing framework for additional testing, this may be requested by code managers as well. This is currently only available for changes proposed to develop branch or any new release/public* branches to come (none yet as of April 2021). Contact branch code manager for questions.  
+7. If you have access to NOAA’s Hera or NCAR’s Cheyenne, developers have the option to use the [DTC regression testing framework](https://github.com/NCAR/UFFDA) for additional testing, this may be requested by code managers as well. This is currently only available for changes proposed to develop branch or any new release/public* branches to come (none yet as of April 2021). Contact branch code manager for questions.  
 
 8. Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
