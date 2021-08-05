@@ -10,7 +10,7 @@ All [releases](https://github.com/NOAA-EMC/EMC_post/releases) available on GitHu
 
 **Release Notes**
 
-Notes on the release can be found on the [Release Page](https://github.com/NOAA-EMC/EMC_post/releases/tag/upp_v9.0.0)
+Notes on the release can be found on the [Release for UPP V9.0.0](https://github.com/NOAA-EMC/EMC_post/releases/tag/upp_v9.0.0) page.
 
 **Known Issues**
 
