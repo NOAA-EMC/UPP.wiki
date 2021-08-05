@@ -11,5 +11,5 @@ Notes on the release can be found on the [Release Page](https://github.com/NOAA-
 
 Modify lines 276 and 277 to read:
 
-fhr=`printf "%02i" ${fhr#0}`
-fhour=`printf "%03i" ${fhr##0} 
+fhr=/`printf "%02i" ${fhr#0}/`
+fhour=/`printf "%03i" ${fhr##0}/`
