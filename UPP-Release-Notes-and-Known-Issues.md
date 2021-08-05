@@ -1,4 +1,4 @@
-## Release Page
+## UPP Release Page
 
 All [releases](https://github.com/NOAA-EMC/EMC_post/releases) available on GitHub.
 
