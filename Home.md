@@ -14,12 +14,14 @@ Please see the [Building UPP](https://github.com/NOAA-EMC/EMC_post/wiki/Building
 Please see the [UPP Code Development](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development) page.
 
 ## Documentation and User Support
-A general information Users Guide is available at: https://upp.readthedocs.io/en/latest/.  
-_[This is a work in progress.]_
 
-For more information about DTC community releases, please visit the DTC UPP User's Page at: https://dtcenter.org/community-code/unified-post-processor-upp, where you can find detailed information about the community version of UPP, download information, online tutorials and users guides, as well as user support. 
+UPP User's Guide
+[latest](https://upp.readthedocs.io/en/latest/)
+[release upp_v9.0.0](https://upp.readthedocs.io/en/upp_v9.0.0/)
 
-Questions about the community UPP can be posted to the UFS Forum: https://forums.ufscommunity.org/forum/post-processing.
+For more information about DTC community releases, please visit the [DTC UPP User's Page](https://dtcenter.org/community-code/unified-post-processor-upp), where you can find detailed information about the community version of UPP, download information, online tutorials and users guides, as well as user support. 
+
+Questions about the community UPP can be posted to the [UFS Forum](https://forums.ufscommunity.org/forum/post-processing).
 
 
 
