@@ -39,3 +39,5 @@ libpng | http://www.libpng.org/pub/png/libpng.html | 1.2.44
 These procedures can be used to build the latest public release of UPP from scratch on non-NOAA platforms as well as NOAA platforms. 
 Details on the installation can be found:
 https://upp.readthedocs.io/en/latest/Installation.html
+
+A list of pre-configured platforms, compiler versions, and NCEPLIBS install for upp_v9.0.0 can be found [here](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers#support-level-1--pre-configured-platforms).
