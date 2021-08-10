@@ -67,7 +67,7 @@ Procedures are similar to those for develop branch above, but with key changes t
 
 Typically, changes incorporated directly into the release/public* branches will be merged into the develop branch by code managers after the public release. Should a change be considered an essential bug fix needed in develop branch as well, code managers will work with the developer to facilitate that process.
 
-# Update your branch at your fork with branch develop at original repository
+# Update your branch at your fork with branch develop at authoritative repository
 * Clone your UPP fork
  ```
   >git clone git@github.com:your_github_account/EMC_post.git
