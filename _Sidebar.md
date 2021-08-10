@@ -6,6 +6,6 @@
 
 ### [UPP Release Notes and Known Issues](UPP-Release-Notes-and-Known-Issues)
  * NCEP Implementation Releases
- * Community Releases
+ * [Community Releases](Community-Releases)
 
 ### [GTG Access](GTG-Access)
