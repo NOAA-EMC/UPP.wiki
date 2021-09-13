@@ -8,12 +8,12 @@
 
 
 # Contribute changes in UPP main development branch develop
-1. Make your UPP fork from https://github.com/NOAA-EMC/EMC_post  
+1. Make your UPP fork from https://github.com/NOAA-EMC/UPP  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
 2. Under your UPP fork, create a feature branch off the branch "develop" at the authoritative repos.  
   ```
-  >git clone git@github.com:your_github_account/EMC_post.git 
-  >git remote add upstream git@github.com:NOAA-EMC/EMC_post.git  
+  >git clone git@github.com:your_github_account/UPP.git 
+  >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
   >git remote -v
   >git fetch upstream
   >git checkout upstream/develop
@@ -22,9 +22,9 @@
   ```  
 
 3. Add your changes in the feature branch and commit.
-4. Open a new issue at https://github.com/NOAA-EMC/EMC_post/issues and briefly document your changes.
+4. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document your changes.
 5. Sync your feature branch with latest changes in branch develop at authoritative repository.  
-  See [here](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
+  See [here](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
 6. Run the UPP regression tests on one of UPP supported platforms (WCOSS-Dell, WCOSS-Cray, Hera).  
    See [here](https://docs.google.com/document/d/1gtk1DBxEa9GsaWbxrxtB4Ot7U_lNIHjLXaU2F6FyD7M/edit) for how to run
 7. Use pull request to submit the changes from your feature branch to the branch develop at authoritative repository.  
@@ -37,13 +37,13 @@ Changes may be proposed to any release/public* branch that is in active developm
 
 Procedures are similar to those for develop branch above, but with key changes to the name of the branch cloned, populating submodules, and additional tests to ensure platform portability.  
 
-1. Make you fork the UPP repository from https://github.com/NOAA-EMC/EMC_post  
+1. Make you fork the UPP repository from https://github.com/NOAA-EMC/UPP  
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
 2. Under your UPP fork, create a feature branch off the branch "develop" at the original repos.  
   ```
-  >git clone -b _branch_name_ --recurse-submodules git@github.com:your_github_account/EMC_post.git  
+  >git clone -b _branch_name_ --recurse-submodules git@github.com:your_github_account/UPP.git  
   (** can replace git@ with https:// if ssh keys not set up)
-  >git remote add upstream git@github.com:NOAA-EMC/EMC_post.git  
+  >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
   >git remote -v
   >git fetch upstream
   >git checkout upstream/_branch_name_
@@ -52,9 +52,9 @@ Procedures are similar to those for develop branch above, but with key changes t
   ```  
 
 3. Add your changes in the feature branch and commit.
-4. Open a new issue at https://github.com/NOAA-EMC/EMC_post/issues and briefly document your changes.  Please add tags to reflect the nature of the issue and branch it affects. 
-5. Sync your feature branch with latest changes in the corresponding branch at upstream EMC_post repository (if needed).  
-  See [here](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
+4. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document your changes.  Please add tags to reflect the nature of the issue and branch it affects. 
+5. Sync your feature branch with latest changes in the corresponding branch at upstream UPP repository (if needed).  
+  See [here](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
 6. Run the UPP regression tests at least one UPP supported NOAA platform. 
   See [here](https://docs.google.com/document/d/1gtk1DBxEa9GsaWbxrxtB4Ot7U_lNIHjLXaU2F6FyD7M/edit) for how to run. If you do not have access to a NOAA HPC, please contact branch code manager. <br>
 
@@ -62,7 +62,7 @@ Procedures are similar to those for develop branch above, but with key changes t
 
 8. Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
   See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
-9. Add the branch code manager (see list above) as a Reviewer on your PR.  This will notify UPP code manager for your pull request. They will run the UPP regression tests and merge your changes into the branch at original EMC_Post repository.
+9. Add the branch code manager (see list above) as a Reviewer on your PR.  This will notify UPP code manager for your pull request. They will run the UPP regression tests and merge your changes into the branch at original UPP repository.
 10. After your pull request is merged at original repository, delete your feature branch. You may repeat step 2) to 8) for your next development. 
 
 Typically, changes incorporated directly into the release/public* branches will be merged into the develop branch by code managers after the public release. Should a change be considered an essential bug fix needed in develop branch as well, code managers will work with the developer to facilitate that process.
@@ -70,7 +70,7 @@ Typically, changes incorporated directly into the release/public* branches will 
 # Update your branch at your fork with branch develop at authoritative repository
 * Clone your UPP fork
  ```
-  >git clone git@github.com:your_github_account/EMC_post.git
+  >git clone git@github.com:your_github_account/UPP.git
  ```
 * checkout your feature branch   
  ```
@@ -78,7 +78,7 @@ Typically, changes incorporated directly into the release/public* branches will 
  ```
 * Add upstream and sync  
  ```
-  >git remote add upstream git@github.com:NOAA-EMC/EMC_post.git   
+  >git remote add upstream git@github.com:NOAA-EMC/UPP.git   
   >git fetch upstream  
   >git merge upstream/develop  
   >git push origin  
