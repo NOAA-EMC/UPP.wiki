@@ -2,7 +2,6 @@
 ***
 Starting at the commit b267dd9, the feature of building standalone UPP with prerequisite libraries from the hpc-stack via cmake is available in develop branch. The UPP users can check out branch develop and build UPP executable or upp lib on WCOSS-Dell, WCOSS-Cray, Hera, Orion and Jet.
 ```
->git submodule update --init CMakeModules
 >cd tests
 >./compile_upp.sh
 ```
