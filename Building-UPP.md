@@ -1,9 +1,9 @@
 ## Build standalone UPP from develop branch via cmake
 ***
-Starting at the commit b267dd9, the feature of building standalone UPP with prerequisite libraries from the hpc-stack via cmake is available in develop branch. The UPP users can check out branch develop and build UPP executable or upp lib on WCOSS-Dell, WCOSS-Cray, Hera, Orion and Jet.
+The UPP users can check out branch develop and build UPP executable or upp lib on WCOSS-Dell, WCOSS-Cray, Hera, Orion and Jet as:
 ```
->cd tests
->./compile_upp.sh
+> cd tests
+> ./compile_upp.sh
 ```
 The executable upp.x is under exec/ and upp lib file libupp.a and relevant include files are under tests/install/lib and tests/install/inlcude. 
 
