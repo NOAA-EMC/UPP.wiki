@@ -41,7 +41,7 @@ Procedures are similar to those for develop branch above, but with key changes t
   See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
 2. Under your UPP fork, create a feature branch off the branch "develop" at the original repos.  
   ```
-  >git clone -b _branch_name_ --recurse-submodules git@github.com:your_github_account/UPP.git  
+  >git clone -b _branch_name_ git@github.com:your_github_account/UPP.git  
   (** can replace git@ with https:// if ssh keys not set up)
   >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
   >git remote -v
