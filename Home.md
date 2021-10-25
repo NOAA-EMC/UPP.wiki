@@ -10,7 +10,7 @@ Please see the [UPP Release Notes and Known Issues](https://github.com/NOAA-EMC/
 ## Building UPP
 Please see the [Building UPP](https://github.com/NOAA-EMC/EMC_post/wiki/Building-UPP) page.
 
-## Contributing enhancement or Bug Fix in UPP code
+## Contributing Enhancement or Bug Fix in UPP Code
 Please see the [UPP Code Development](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development) page.
 
 ## Documentation and User Support
