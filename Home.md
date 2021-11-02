@@ -5,13 +5,16 @@ The EMC_post repository contains source code and supporting files for the Unifie
 This wiki is a work in progress; more information will be added as time allows.  
 
 ## UPP releases
-Please see the [UPP Release Notes and Known Issues](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Release-Notes-and-Known-Issues) page.
+Please see the [UPP Release Notes and Known Issues](https://github.com/NOAA-EMC/UPP/wiki/UPP-Release-Notes-and-Known-Issues) page.
 
 ## Building UPP
-Please see the [Building UPP](https://github.com/NOAA-EMC/EMC_post/wiki/Building-UPP) page.
+Please see the [Building UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-UPP) page.
+
+## Running UPP
+Please see the [Running UPP](https://github.com/NOAA-EMC/UPP/wiki/Runninging-UPP) page.
 
 ## Contributing Enhancement or Bug Fix in UPP Code
-Please see the [UPP Code Development](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development) page.
+Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page.
 
 ## Documentation and User Support
 
