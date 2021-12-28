@@ -2,9 +2,9 @@
 The GTG code is protected intellectual property and is not available to the public. Only approved persons will be allowed access to the repository.  
 
 ## How to clone GTG repository
-**1. Clone the EMC_post repository**
+**1. Clone the UPP repository**
 
-     git clone https://github.com/NOAA-EMC/EMC_post
+     git clone https://github.com/NOAA-EMC/UPP 
 
 **2. Change directories to EMC_post**
 
