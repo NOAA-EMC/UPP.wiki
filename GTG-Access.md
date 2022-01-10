@@ -5,7 +5,7 @@ The GTG code is protected intellectual property and is not available to the publ
 **1. Clone the UPP repository with recursive option**
 
      git clone https://github.com/NOAA-EMC/UPP 
-     git -c submodule."sorc/post_gtg.fd".update=checkout submodule update --init --recursive
+     git -c submodule."post_gtg.fd".update=checkout submodule update --init --recursive
 
 
 If you have been previously granted access to the GTG repository, these procedures will populate the code in to UPP/sorc/post_gtg.fd directory.  
