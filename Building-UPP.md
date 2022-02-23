@@ -1,6 +1,6 @@
 ## Build standalone UPP via cmake with develop branch
 ***
-The UPP users can check out develop branch and build UPP executable or upp lib on WCOSS-Dell, WCOSS-Cray, Hera, Orion and Jet as:
+The UPP users can check out develop branch and build UPP executable or upp lib on WCOSS-Dell, WCOSS-Cray, WCOSS2, Hera, Orion and Jet as:
 ```
 > cd tests
 > ./compile_upp.sh
