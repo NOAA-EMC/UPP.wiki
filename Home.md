@@ -1,6 +1,6 @@
 # Welcome to the UPP wiki!
 
-The EMC_post repository contains source code and supporting files for the Unified Post Processor (UPP).  UPP is used operationally at EMC for numerous weather model applications (e.g. GFS, GEFS, HAFS).  A community version is also supported and distributed via the Developmental Testbed Center (DTC).  
+The UPP repository contains source code and supporting files for the Unified Post Processor (UPP). The UPP is currently used in operations with the Global Forecast System (GFS), GFS Ensemble Forecast System (GEFS), North American Mesoscale (NAM), Rapid Refresh (RAP), High Resolution Rapid Refresh (HRRR), Short Range Ensemble Forecast (SREF), and Hurricane WRF (HWRF) applications. It is also used in the Unified Forecasting System (UFS), including the Rapid Refresh Forecast System (RRFS), Hurricane Application Forecasting System (HAFS), and the Medium Range Weather (MRW) and Short Range Weather (SRW) Applications.
 
 This wiki is a work in progress; more information will be added as time allows.  
 
