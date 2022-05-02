@@ -1,4 +1,10 @@
-# itag templates
+## How to Run UPP
+Step by step guides to running standalone UPP (not part of an application) can be found in the latest [UPP Users Guide](https://upp.readthedocs.io/en/latest/).  When running as part of an application, e.g. UFS SRW or MRW Apps, operational workflows, etc., please refer to application documentation for running UPP as part of that system. 
+
+
+## itag templates
+Below are a few examples of itags used for running different applications. Please see [UPP Users Guide](https://upp.readthedocs.io/en/latest/) for more information about itags.
+
 * itag for processing RRFS 
 ```
 &model_inputs
