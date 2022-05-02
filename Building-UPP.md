@@ -7,7 +7,9 @@ The UPP users can check out develop branch and build UPP executable or UPP lib o
 ```
 The executable upp.x is under exec/ and upp lib file libupp.a and relevant include files are under tests/install/lib and tests/install/inlcude. 
 
-## Prerequisite libraries from 
+
+## Prerequisite libraries
+Currently all prerequisite libraries are built via [HPC-stack](https://github.com/NOAA-EMC/hpc-stack). If building UPP on a platform not listed above and supported through the compile_upp.sh script, the user but first install hpc-stack and add the proper module files to the UPP directory tree.  
 * **NCEPLIBS**
 
 Library name | source       | version
