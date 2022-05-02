@@ -18,10 +18,13 @@ Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-C
 
 ## Documentation and User Support
 
-UPP User's Guide
+UPP User Guide for latest public releases:
 
 [latest](https://upp.readthedocs.io/en/latest/) <br>
-[release upp_v9.0.0](https://upp.readthedocs.io/en/upp_v9.0.0/)
+[release upp_v9.0.1](https://upp.readthedocs.io/en/upp_v9.0.1/)
+
+Technical code-level documentation: 
+https://noaa-emc.github.io/UPP/.
 
 For more information about DTC community releases, please visit the [DTC UPP User's Page](https://dtcenter.org/community-code/unified-post-processor-upp), where you can find detailed information about the community version of UPP, download information, online tutorials and users guides, as well as user support. 
 
