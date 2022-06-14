@@ -16,6 +16,9 @@ Please see the [Running UPP](https://github.com/NOAA-EMC/UPP/wiki/Runninging-UPP
 ## Contributing Enhancement or Bug Fix in UPP Code
 Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page.
 
+## UPP develop branch Update
+Please see [UPP develop commits] page
+
 ## Documentation and User Support
 
 UPP User Guide for latest public releases:
