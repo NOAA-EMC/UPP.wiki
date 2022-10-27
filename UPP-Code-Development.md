@@ -29,7 +29,7 @@
    See [here](https://docs.google.com/document/d/1gtk1DBxEa9GsaWbxrxtB4Ot7U_lNIHjLXaU2F6FyD7M/edit) for how to run
 7. Use pull request to submit the changes from your feature branch to the branch develop at authoritative repository.  
   See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
-8. Notify UPP code manager Wen Meng (wen.meng@noaa.gov) or Hui-ya Chuang (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
+8. Notify UPP code manager **Wen Meng** (wen.meng@noaa.gov) or **Hui-ya Chuang** (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
 9. After your pull request is merged at authoritative repository, delete your feature branch. You may repeat step 2) to 8) for your next development. 
 
 # Contribute changes in UPP for public UFS application branches
