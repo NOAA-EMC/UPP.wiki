@@ -31,7 +31,7 @@ https://noaa-emc.github.io/UPP/.
 
 For more information about DTC community releases, please visit the [DTC UPP User's Page](https://dtcenter.org/community-code/unified-post-processor-upp), where you can find detailed information about the community version of UPP, download information, online tutorials and users guides, as well as user support. 
 
-Questions about the community UPP can be posted to the [UFS Forum](https://forums.ufscommunity.org/forum/post-processing).
+Questions about the community UPP can be posted to [GitHub Discussions](https://github.com/NOAA-EMC/UPP/discussions).
 
 
 
