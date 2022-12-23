@@ -24,7 +24,7 @@ Please see [here](https://github.com/NOAA-EMC/UPP/issues/518).
 UPP User Guide for latest public releases:
 
 [latest](https://upp.readthedocs.io/en/latest/) <br>
-[release upp_v9.0.1](https://upp.readthedocs.io/en/upp_v9.0.1/)
+[release upp_v11.0.0](https://upp.readthedocs.io/en/upp_v11.0.0/)
 
 Technical code-level documentation: 
 https://noaa-emc.github.io/UPP/.
