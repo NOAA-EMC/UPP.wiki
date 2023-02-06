@@ -1,0 +1,11 @@
+## *** Disclaimer ***
+The IFI code is protected intellectual property and is not available to the public. Only approved persons will be allowed access to the repository.  
+
+## How to clone IFI repository
+**1. Clone the UPP repository with recursive option**
+
+     git clone https://github.com/NOAA-EMC/UPP 
+     git -c submodule."sorc/libIFI.fd".update=checkout submodule update --init --recursive
+
+
+If you have been previously granted access to the GTG repository, these procedures will populate the code in to UPP/sorc/libIFI.fd directory.  
