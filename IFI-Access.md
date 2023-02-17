@@ -8,4 +8,4 @@ The IFI code is protected intellectual property and is not available to the publ
      git -c submodule."sorc/libIFI.fd".update=checkout submodule update --init --recursive
 
 
-If you have been previously granted access to the GTG repository, these procedures will populate the code in to UPP/sorc/libIFI.fd directory.  
+If you have been previously granted access to the IFI repository, these procedures will populate the code in to UPP/sorc/libIFI.fd directory.  
