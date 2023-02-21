@@ -1,5 +1,5 @@
 ## *** Disclaimer ***
-The IFI code is protected intellectual property and is not available to the public. Only approved persons will be allowed access to the repository.  
+The In-Flight Icing(IFI) code is protected intellectual property and is not available to the public. Only approved persons will be allowed access to the repository.  
 
 ## How to clone IFI repository
 **1. Clone the UPP repository with recursive option**
