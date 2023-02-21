@@ -3,11 +3,17 @@ The In-Flight Icing(IFI) code is protected intellectual property and is not avai
 
 ## How to clone IFI repository
 **1. Clone the UPP repository with recursive option**
-
+```
      git clone https://github.com/NOAA-EMC/UPP 
      git -c submodule."sorc/libIFI.fd".update=checkout submodule update --init --recursive
-
+```
 *If you have been previously granted access to the IFI repository, these procedures will populate the code in to UPP/sorc/libIFI.fd directory.  
+**2. Restrict the IFI code**
+```
+   cd UPP/sorc
+   chmod -R go-rwx libIFI.fd
+```
+*Please do not distribute the IFI code to the public.
 
 ## How to build UPP executable for generating IFI product
 There are two options:
