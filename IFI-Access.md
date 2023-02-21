@@ -10,8 +10,8 @@ The In-Flight Icing(IFI) code is protected intellectual property and is not avai
 *If you have been previously granted access to the IFI repository, these procedures will populate the code in to UPP/sorc/libIFI.fd directory.  
 **2. Restrict the IFI code**
 ```
-   cd UPP/sorc
-   chmod -R go-rwx libIFI.fd
+   cd UPP
+   chmod -R go-rwx sorc
 ```
 *Please do not distribute the IFI code to the public.
 
