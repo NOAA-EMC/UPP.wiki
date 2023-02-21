@@ -11,3 +11,8 @@ If you have been previously granted access to the IFI repository, these procedur
 
 ## How to build UPP executable including IFI code
 There are two options:
+1. Check out IFI code and build along with the general UPP code
+```
+cd UPP/tests
+./compile_upp.sh -I
+```
