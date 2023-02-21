@@ -11,8 +11,13 @@ If you have been previously granted access to the IFI repository, these procedur
 
 ## How to build UPP executable including IFI code
 There are two options:
-1. Check out IFI code and build along with the general UPP code
+1. Internal build: Check out IFI code and build along with the general UPP code. This feature should be used on WCOSS2.
 ```
 cd UPP/tests
 ./compile_upp.sh -I
+```
+2. External build: Build with pre-installed IFI library. This feature should be used on Hera, Orion and Acorn.
+```
+cd UPP/tests
+./compile_upp.sh -i
 ```
