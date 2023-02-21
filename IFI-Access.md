@@ -16,7 +16,7 @@ There are two options:
 cd UPP/tests
 ./compile_upp.sh -I
 ```
-2. External build: Build with pre-installed IFI library. This feature should be used on Hera, Orion and Acorn.
+2. External build: Build with pre-installed IFI library (access for authorized users only). This feature should be used on Hera, Orion and Acorn.
 ```
 cd UPP/tests
 ./compile_upp.sh -i
