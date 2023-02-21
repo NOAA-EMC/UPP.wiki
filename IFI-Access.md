@@ -9,7 +9,7 @@ The IFI code is protected intellectual property and is not available to the publ
 
 If you have been previously granted access to the IFI repository, these procedures will populate the code in to UPP/sorc/libIFI.fd directory.  
 
-## How to build UPP executable including IFI code
+## How to build UPP executable for generating IFI product
 There are two options:
 1. Internal build: Check out IFI code and build along with the general UPP code. This feature should be used on WCOSS2.
 ```
