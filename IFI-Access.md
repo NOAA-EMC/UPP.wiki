@@ -24,8 +24,16 @@ There are two options:
 cd UPP/tests
 ./compile_upp.sh -I
 ```
+  You would expect the following messages from your build log: 
+
+    **Building IFI inside the post.**
+    **Enabling USE_IFI in the post.**
 **2. External build: Build with pre-installed IFI library (access for authorized users only). This feature should be used on Hera, Orion and Acorn.**
 ```
 cd UPP/tests
 ./compile_upp.sh -i
 ```
+  You would expect the following messages from your build log: 
+
+    **Linking to IFI external to the post.**
+    **Enabling USE_IFI in the post.**
