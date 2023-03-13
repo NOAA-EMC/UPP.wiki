@@ -15,3 +15,13 @@ If you have been previously granted access to the GTG repository, these procedur
       ./compile_upp.sh -g
 
 You would expect the following messages from your build log:
+```
+    **post_gtg.fd/gtg_ctlblk.F90.o**
+    **post_gtg.fd/gtg_algo.F90.o**
+    **post_gtg.fd/gtg_compute.F90.o**
+    **post_gtg.fd/gtg_config.F90.o**
+    **post_gtg.fd/gtg_filter.F90.o**
+    **post_gtg.fd/gtg_indices.F90.o**
+    **post_gtg.fd/gtg_smoothseams.F90.o**
+    **post_gtg.fd/map_routines.F90.o**
+```
