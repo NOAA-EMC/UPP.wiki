@@ -5,7 +5,7 @@ The GTG code is protected intellectual property and is not available to the publ
 Yali Mao: yali.mao@noaa.gov 
 
 **NCAR Code Managers:** 
-Domingo Munoz-Esparaza:  domingom@ucar.edu and Jason Craig: jcraig@ucar.edu
+Domingo Munoz-Esparza:  domingom@ucar.edu and Jason Craig: jcraig@ucar.edu
 
 
 
