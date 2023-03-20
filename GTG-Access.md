@@ -1,8 +1,12 @@
 ## *** Disclaimer ***
 The GTG code is protected intellectual property and is not available to the public. Only approved persons will be allowed access to the repository. To inquire about access, please contact the primary code manager with justification for access. The code manager will evaluate the request and discuss with the software developers to determine whether to approve or deny. All parties must agree and give approval for access to be granted. If access is granted, new users should be trained by code manager or appropriate point of contact in the proper access and use of the repository to ensure integrity of the intellectual property.
 
-Primary Code Manager: 
-Yali Mao (NOAA/EMC) yali.mao@noaa.gov 
+**EMC Code Manager:** 
+Yali Mao: yali.mao@noaa.gov 
+
+**NCAR Code Managers:** 
+Domingo Munoz-Esparaza:  domingom@ucar.edu and Jason Craig: jcraig@ucar.edu
+
 
 
 ## How to clone GTG repository
