@@ -5,7 +5,7 @@ EMC Code manager:
 Sam Trahan (NOAA/GSL): samuel.trahan@noaa.gov 
 
 NCAR Code manager:
-Kate Fossell (NCAR): fossell@ucar.edu
+Paul Prestopnik (NCAR): prestop@ucar.edu
 
 ## How to clone IFI repository
 **1. Clone the UPP repository with recursive option**
