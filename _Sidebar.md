@@ -13,3 +13,5 @@
 ### [GTG Access](GTG-Access)
 
 ### [IFI Access](IFI-Access)
+
+### [UPP Terms of Use Notice](https://github.com/NOAA-EMC/UPP/wiki/UPP-Terms-of-Use-Notice)
