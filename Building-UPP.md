@@ -16,12 +16,13 @@ Library name | source       | version
 ------------ | -------------|--------
 bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.4.1 | 
 SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.3.3 |
-w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.9.2
-nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.2
-g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.4.5
-g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.10.2
-wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.2.0
-sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.3.2
+IP | https://github.com/NOAA-EMC/NCEPLIBS-ip | 3.3.3 |
+w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.9.2 |
+nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.2 |
+g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.4.5 |
+g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.10.2 |
+wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.2.0 |
+sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.3.2 |
 
 * **The Third Party**
 
