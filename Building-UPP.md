@@ -14,15 +14,15 @@ Currently all prerequisite libraries are built via [HPC-stack](https://github.co
 
 Library name | source       | version
 ------------ | -------------|--------
-bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.0.3 | 
+bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.4.1 | 
 SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.0.3
 w3nco | https://github.com/NOAA-EMC/NCEPLIBS-w3nco | 2.0.7
 w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.4.0
-nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.2.4
-g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.1.1
-g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.5.1
-wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.1.1
-sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.1.0
+nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.2
+g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.4.5
+g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.10.2
+wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.2.0
+sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.3.2
 
 * **The Third Party**
 
@@ -31,9 +31,9 @@ Library name | source       | version|
 crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.4.0
 NetCDF-parallel | https://www.unidata.ucar.edu/downloads/netcdf/index.jsp | 4.7.4
 HDF5-parallel |  | 1.10.6
-jasper | https://github.com/mdadams/jasper | 1.900.1
+jasper | https://github.com/mdadams/jasper | 2.0.25
 zlib | https://github.com/madler/zlib |1.2.11
-libpng | http://www.libpng.org/pub/png/libpng.html | 1.2.44
+libpng | http://www.libpng.org/pub/png/libpng.html | 1.6.37
 
 ***
 ## Build latest public UPP version via cmake
