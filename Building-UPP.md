@@ -15,9 +15,8 @@ Currently all prerequisite libraries are built via [HPC-stack](https://github.co
 Library name | source       | version
 ------------ | -------------|--------
 bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.4.1 | 
-SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.0.3
-w3nco | https://github.com/NOAA-EMC/NCEPLIBS-w3nco | 2.0.7
-w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.4.0
+SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.3.3 |
+w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.9.2
 nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.2
 g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.4.5
 g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.10.2
