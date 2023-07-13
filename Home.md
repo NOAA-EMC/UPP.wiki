@@ -11,7 +11,7 @@ Please see the [UPP Release Notes and Known Issues](https://github.com/NOAA-EMC/
 Please see the [Building UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-UPP) page.
 
 ## Running UPP
-Please see the [Running UPP](https://github.com/NOAA-EMC/UPP/wiki/Runninging-UPP) page.
+Please see the [Running UPP](https://github.com/NOAA-EMC/UPP/wiki/Running-UPP) page.
 
 ## Contributing Enhancement or Bug Fix in UPP Code
 Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page.
