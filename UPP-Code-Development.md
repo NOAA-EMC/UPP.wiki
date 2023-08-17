@@ -2,7 +2,7 @@
 * NCEP production suite implementation branches - **develop**, **master**, release/gefs(gfs)*:  
   Wen Meng(Wen.Meng@noaa.gov), Hui-ya Chuang(Hui-ya.Chuang@noaa.gov)
 * UFS release branch - **release/public-v***:  
-  Kate Fossell(fossell@ucar.edu), Fernando Andrade-Maldonado(fernando.andrade-maldonado@noaa.gov), Wen Meng(Wen.Meng@noaa.gov
+  Fernando Andrade-Maldonado(fernando.andrade-maldonado@noaa.gov), Wen Meng(Wen.Meng@noaa.gov
 * HWRF implementation branch - **HWRF**:  
   Zhan Zhang(zhan.zhang@noaa.gov), Bin Liu(Bin.Liu@noaa.gov)
 
