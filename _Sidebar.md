@@ -6,9 +6,11 @@
 
 ### [Running UPP](Running-UPP)
 
+### [Documentation and User Support](Documentation-and-User-Support)
+
 ### [Branching and Release Strategy](Branching-&-Release-Strategy)
 
-### [UPP Code Development](UPP-Code-Development)
+### [Developer Support](UPP-Code-Development)
 
 ### [UPP Release Notes and Known Issues](UPP-Release-Notes-and-Known-Issues)
 
