@@ -10,6 +10,11 @@ The [UPP User's Guide](https://upp.readthedocs.io/en/latest/) has the most compr
 | [Release v11.0.0](https://upp.readthedocs.io/en/upp_v11.0.0/) | Documentation for the v11.0.0 standalone release. |
 | [Develop Branch/Latest](https://upp.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
 
+Technical code-level documentation is available at: https://noaa-emc.github.io/UPP/.
+
 ## Learning Materials 
 
 The Earth Prediction Innovation Center (EPIC) website includes [Technical FAQs](https://epic.noaa.gov/technical-faqs/) and [Tutorials](https://epic.noaa.gov/tutorials/) that can help users get started with UFS applications and components. 
+
+For more information about community releases, please visit the [EPIC UPP page](https://epic.noaa.gov/unified-post-processor/), where you can find detailed information about the community version of UPP, download information, online tutorials and users guides, as well as user support. 
+
