@@ -10,8 +10,6 @@
 
 ### [Developer Support](UPP-Code-Development)
 
-### [UPP Release Notes and Known Issues](UPP-Release-Notes-and-Known-Issues)
-
 ### [GTG Access](GTG-Access)
 
 ### [IFI Access](IFI-Access)
