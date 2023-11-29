@@ -19,6 +19,8 @@ Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-C
 
 The latest `develop` branch updates are tracked in [Issue #518](https://github.com/NOAA-EMC/UPP/issues/518).
 
+Users may also find the [UPP Branching and Release Strategy](https://github.com/NOAA-EMC/UPP/wiki/Branching-&-Release-Strategy) informative.
+
 ## UPP releases
 Releases are managed and documented via the [Release Page](https://github.com/NOAA-EMC/EMC_post/releases).
 Users may also view the list of previous [NCEP Implementation Releases](https://github.com/NOAA-EMC/UPP/wiki/UPP-Releases-for-NCEP-Implementation-and-Development) (no longer used).
