@@ -1,6 +1,24 @@
-## How to Run UPP
-Step by step guides to running standalone UPP (not part of an application) can be found in the latest [UPP Users Guide](https://upp.readthedocs.io/en/latest/).  When running as part of an application, e.g. UFS SRW or MRW Apps, operational workflows, etc., please refer to application documentation for running UPP as part of that system. 
+## Building the UPP
 
+### Build standalone UPP via cmake with develop branch
+***
+The UPP users can check out develop branch and build UPP executable or UPP lib on WCOSS-Dell, WCOSS-Cray, WCOSS2, Hera, Orion, Jet, and Cheyenne as:
+```
+> cd tests
+> ./compile_upp.sh
+```
+The executable upp.x is under exec/ and upp lib file libupp.a and relevant include files are under tests/install/lib and tests/install/inlcude. 
+
+***
+### Build latest public UPP version via cmake
+These procedures can be used to build the latest public release of UPP from scratch on non-NOAA platforms as well as NOAA platforms. 
+Details on the installation can be found:
+https://upp.readthedocs.io/en/latest/Installation.html
+
+A list of pre-configured platforms, compiler versions, and NCEPLIBS install for upp_v9.0.0 can be found [here](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers#support-level-1--pre-configured-platforms).
+
+## How to Run the UPP
+Step by step guides to running standalone UPP (not part of an application) can be found in the latest [UPP Users Guide](https://upp.readthedocs.io/en/latest/).  When running as part of an application, e.g. UFS SRW or MRW Apps, operational workflows, etc., please refer to application documentation for running UPP as part of that system. 
 
 ## itag templates
 Below are a few examples of itags used for running different applications. Please see [UPP Users Guide](https://upp.readthedocs.io/en/latest/) for more information about itags.
