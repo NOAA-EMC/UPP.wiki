@@ -10,6 +10,8 @@
 
 ### [Branching and Release Strategy](Branching-&-Release-Strategy)
 
+### [Releases](https://github.com/NOAA-EMC/UPP/releases)
+
 ### [GTG Access](GTG-Access)
 
 ### [IFI Access](IFI-Access)
