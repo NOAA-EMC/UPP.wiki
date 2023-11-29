@@ -13,14 +13,11 @@ Please see the [Getting Started](https://github.com/NOAA-EMC/UPP/wiki/Getting-St
 ## Building and Running the UPP
 Please see the [Building and Running the UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-and-Running-the-UPP) page.
 
-## Developer Support
-Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page for information on contributing an enhancement or bug fix to UPP Code.
-
-The latest `develop` branch updates are tracked in [Issue #518](https://github.com/NOAA-EMC/UPP/issues/518).
-
 ## Documentation and User Support
 
 Please see the [Documentation and User Support](Documentation-and-User-Support) page for information on documentation.
 
+## Developer Support
+Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page for information on contributing an enhancement or bug fix to UPP Code.
 
-
+The latest `develop` branch updates are tracked in [Issue #518](https://github.com/NOAA-EMC/UPP/issues/518).
