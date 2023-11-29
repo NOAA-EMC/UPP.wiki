@@ -17,6 +17,12 @@ Please see the [Building and Running the UPP](https://github.com/NOAA-EMC/UPP/wi
 
 Please see the [Documentation and User Support](Documentation-and-User-Support) page for information on documentation.
 
+### Releases 
+Releases are managed and documented via the [Release Page](https://github.com/NOAA-EMC/EMC_post/releases).
+Known issues with UFS public releases are documented on the [Community Releases](https://github.com/NOAA-EMC/UPP/wiki/Community-Releases) page.
+
+Users may also view the list of previous [NCEP Implementation Releases](https://github.com/NOAA-EMC/UPP/wiki/UPP-Releases-for-NCEP-Implementation-and-Development) (no longer used).
+
 ## Developer Support
 Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page for information on contributing an enhancement or bug fix to UPP Code.
 
