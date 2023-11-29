@@ -1,11 +1,14 @@
 # Welcome to the UPP wiki!
 
-The UPP repository contains source code and supporting files for the Unified Post Processor (UPP). Included in the wiki is important information about code and repository management, code contribution and developer information, and quick links to additional information.  
+The UPP repository contains source code and supporting files for the Unified Post Processor (UPP). This wiki includes important information about code and repository management, code contribution and developer information, and quick links to additional information.  
 
 This wiki is a work in progress; more information will be added as time allows.  
 
 ## UPP releases
 Please see the [UPP Release Notes and Known Issues](https://github.com/NOAA-EMC/UPP/wiki/UPP-Release-Notes-and-Known-Issues) page.
+
+## Getting Started
+Please see the [Getting Started](https://github.com/NOAA-EMC/UPP/wiki/Getting-Started) page for information on supported platforms and prerequisite libraries.
 
 ## Building UPP
 Please see the [Building UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-UPP) page.
@@ -13,11 +16,10 @@ Please see the [Building UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-UPP)
 ## Running UPP
 Please see the [Running UPP](https://github.com/NOAA-EMC/UPP/wiki/Running-UPP) page.
 
-## Contributing Enhancement or Bug Fix in UPP Code
-Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page.
+## Developer Support
+Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page for information on contributing an enhancement or bug fix to UPP Code.
 
-## UPP develop branch Update
-Please see [here](https://github.com/NOAA-EMC/UPP/issues/518).
+The latest `develop` branch updates are tracked in [Issue #518](https://github.com/NOAA-EMC/UPP/issues/518).
 
 ## Documentation and User Support
 
