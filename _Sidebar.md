@@ -2,9 +2,7 @@
 
 ### [Getting Started](Getting-Started)
 
-### [Building UPP](Building-UPP)
-
-### [Running UPP](Running-UPP)
+### [Building and Running the UPP](Building-and-Running-the-UPP)
 
 ### [Documentation and User Support](Documentation-and-User-Support)
 
