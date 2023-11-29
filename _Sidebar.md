@@ -6,9 +6,9 @@
 
 ### [Documentation and User Support](Documentation-and-User-Support)
 
-### [Branching and Release Strategy](Branching-&-Release-Strategy)
-
 ### [Developer Support](UPP-Code-Development)
+
+### [Branching and Release Strategy](Branching-&-Release-Strategy)
 
 ### [GTG Access](GTG-Access)
 
