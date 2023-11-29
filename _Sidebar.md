@@ -1,5 +1,7 @@
 ### [Home](HOME)
 
+### [Getting Started](Getting Started)
+
 ### [Building UPP](Building-UPP)
 
 ### [Running UPP](Running-UPP)
