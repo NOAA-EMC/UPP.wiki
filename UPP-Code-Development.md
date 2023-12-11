@@ -1,90 +1,62 @@
 # Code Managers
 * NCEP production suite implementation branches - **develop**, **master**, release/gefs(gfs)*:  
-  Wen Meng(Wen.Meng@noaa.gov), Hui-ya Chuang(Hui-ya.Chuang@noaa.gov)
+  Wen Meng (Wen.Meng@noaa.gov), Hui-ya Chuang (Hui-ya.Chuang@noaa.gov)
 * UFS release branch - **release/public-v***:  
-  Fernando Andrade-Maldonado(fernando.andrade-maldonado@noaa.gov), Wen Meng(Wen.Meng@noaa.gov
+  Fernando Andrade-Maldonado (fernando.andrade-maldonado@noaa.gov), Wen Meng(Wen.Meng@noaa.gov)
 * HWRF implementation branch - **HWRF**:  
-  Zhan Zhang(zhan.zhang@noaa.gov), Bin Liu(Bin.Liu@noaa.gov)
+  Zhan Zhang (zhan.zhang@noaa.gov), Bin Liu (Bin.Liu@noaa.gov)
 
 
-# Contribute changes in UPP main development branch develop
-1. Make your UPP fork from https://github.com/NOAA-EMC/UPP  
-  See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
-2. Under your UPP fork, create a feature branch off the branch "develop" at the authoritative repos.  
-  ```
-  >git clone git@github.com:your_github_account/UPP.git 
-  >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
-  >git remote -v
-  >git fetch upstream
-  >git checkout upstream/develop
-  >git checkout -b your_feature_branch  
-  >git push -u origin your_feature_branch  
-  ```  
+# Contribute Changes to the UPP Main Development Branch (`develop`)
+1. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document the changes you plan to contribute to UPP code and why they are needed.
+1. Create a UPP fork from https://github.com/NOAA-EMC/UPP by following the [GitHub documentation](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository) on how to fork a repository. 
+1. Clone your new UPP fork onto your local system and add the authoritative UPP repository as `upstream`.  
+   ```
+   >git clone git@github.com:your_github_account/UPP.git 
+   >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
+   ```  
 
-3. Add your changes in the feature branch and commit.
-4. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document your changes.
-5. Sync your feature branch with latest changes in branch develop at authoritative repository.  
-  See [here](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
-6. Run the UPP regression tests on one of UPP supported platforms (WCOSS-Dell, WCOSS-Cray, Hera).  
-   See [here](https://docs.google.com/document/d/1gtk1DBxEa9GsaWbxrxtB4Ot7U_lNIHjLXaU2F6FyD7M/edit) for how to run
-7. Use pull request to submit the changes from your feature branch to the branch develop at authoritative repository.  
-  See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
-8. Notify UPP code manager **Wen Meng** (wen.meng@noaa.gov) or **Hui-ya Chuang** (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the branch "develop" at original repository.
-9. After your pull request is merged at authoritative repository, delete your feature branch. You may repeat step 2) to 8) for your next development. 
+1. Under your UPP fork, create a feature branch off the `develop` branch. 
+   ```
+   >git checkout -b your_feature_branch  
+   >git push -u origin your_feature_branch  
+   ```  
+1. Add your changes to the feature branch, commit, and push the changes to your remote repository.
+1. [Sync your feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) with latest changes in the authoritative repository's `develop` branch. 
+1. [Run the UPP regression tests](https://github.com/NOAA-EMC/UPP/wiki/Running-RT-Tests) on one of UPP supported platforms (i.e., WCOSS2, Hera, Orion).  
+1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the `develop` branch of the UPP authoritative repository. 
+1. Notify UPP code manager **Wen Meng** (wen.meng@noaa.gov) or **Hui-ya Chuang** (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the `develop` branch of the original authoritative repository.
+1. After your pull request is merged into the authoritative repository, delete your feature branch. You may repeat steps 4-10 to add additional UPP developments. 
 
-# Contribute changes in UPP for public UFS application branches
-Changes may be proposed to any release/public* branch that is in active development. Bug fixes may also be proposed to branches already frozen and code managers will help determine the appropriate action. Developers should contact the branch code manager (see above) for questions and assistance.  
+# Contribute Changes to Other UPP Branches
+Changes may be proposed to any `release/public*` branch that is in active development. Bug fixes may also be proposed to branches already frozen, and code managers will help determine the appropriate action. Developers should contact the branch code manager (see above) for questions and assistance.  
 
-Procedures are similar to those for develop branch above, but with key changes to the name of the branch cloned, populating submodules, and additional tests to ensure platform portability.  
+Procedures are similar to those for the `develop` branch above but include key changes to the name of the branch cloned and tests required to ensure platform portability.  
 
-1. Make you fork the UPP repository from https://github.com/NOAA-EMC/UPP  
-  See [here](https://help.github.com/en/articles/fork-a-repo) for how to do it.
-2. Under your UPP fork, create a feature branch off the branch "develop" at the original repos.  
-  ```
-  >git clone -b _branch_name_ git@github.com:your_github_account/UPP.git  
-  (** can replace git@ with https:// if ssh keys not set up)
-  >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
-  >git remote -v
-  >git fetch upstream
-  >git checkout upstream/_branch_name_
-  >git checkout -b _your_feature_branch_  
-  >git push -u origin _your_feature_branch_  
-  ```  
+1. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document the changes you plan to contribute to UPP code and why they are needed.
+1. Create a UPP fork from https://github.com/NOAA-EMC/UPP by following the [GitHub documentation](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository) on how to fork a repository. 
+1. Clone your new UPP fork onto your local system and add the authoritative UPP repository as `upstream`.  
+   ```
+   >git clone git@github.com:your_github_account/UPP.git 
+   >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
+   ```  
 
-3. Add your changes in the feature branch and commit.
-4. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document your changes.  Please add tags to reflect the nature of the issue and branch it affects. 
-5. Sync your feature branch with latest changes in the corresponding branch at upstream UPP repository (if needed).  
-  See [here](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development#update-your-branch-at-your-fork-with-branch-develop-at-original-repository) for how to do
-6. Run the UPP regression tests at least one UPP supported NOAA platform. 
-  See [here](https://docs.google.com/document/d/1gtk1DBxEa9GsaWbxrxtB4Ot7U_lNIHjLXaU2F6FyD7M/edit) for how to run. If you do not have access to a NOAA HPC, please contact branch code manager. <br>
+1. Under your UPP fork, create a feature branch off the branch you plan to work with (e.g., `release/public-v3`, `release/upp_v11.0.0`). This example will use `release/public-v3`.
+   ```
+   >git checkout release/public-v3
+   >git checkout -b your_feature_branch  
+   >git push -u origin your_feature_branch  
+   ```  
+1. Add your changes to the feature branch, commit, and push the changes to your remote repository.
+1. [Sync your feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) with latest changes in the authoritative repository's corresponding branch (e.g., `release/public-v3`). 
+1. [Run the UPP regression tests](https://github.com/NOAA-EMC/UPP/wiki/Running-RT-Tests) on at least one of the UPP-supported platform (i.e., WCOSS2, Hera, Orion). 
+   - If you have access to NOAA's Hera system, developers have the option to use the [DTC regression testing framework](https://github.com/NCAR/UFFDA) for additional testing; this may be requested by code managers as well. This is currently only available for changes proposed to the `develop` branch or any new `release/public*` branches. Contact branch code manager for questions.  
+1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the `develop` branch of the UPP authoritative repository. 
+1. Add the branch code manager (see list above) as a Reviewer on your PR.  This will notify the UPP code manager of your pull request. They will run the UPP regression tests and merge your changes into the branch in the authoritative UPP repository.
+1. After your pull request is merged into the original repository, delete your feature branch. You may repeat steps 4-10 for any future development. 
 
-7. If you have access to NOAA’s Hera or NCAR’s Cheyenne, developers have the option to use the [DTC regression testing framework](https://github.com/NCAR/UFFDA) for additional testing, this may be requested by code managers as well. This is currently only available for changes proposed to develop branch or any new release/public* branches to come (none yet as of April 2021). Contact branch code manager for questions.  
+Typically, changes incorporated directly into the `release/public*` branches will be merged into the `develop` branch by code managers after the public release. If a change is considered an essential bug fix needed in the `develop` branch as well, code managers will work with the developer to facilitate that process.
 
-8. Use pull request to submit the changes from your feature branch to the branch develop at original repository.  
-  See [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for how do it.
-9. Add the branch code manager (see list above) as a Reviewer on your PR.  This will notify UPP code manager for your pull request. They will run the UPP regression tests and merge your changes into the branch at original UPP repository.
-10. After your pull request is merged at original repository, delete your feature branch. You may repeat step 2) to 8) for your next development. 
-
-Typically, changes incorporated directly into the release/public* branches will be merged into the develop branch by code managers after the public release. Should a change be considered an essential bug fix needed in develop branch as well, code managers will work with the developer to facilitate that process.
-
-# Update your branch at your fork with branch develop at authoritative repository
-* Clone your UPP fork
- ```
-  >git clone git@github.com:your_github_account/UPP.git
- ```
-* checkout your feature branch   
- ```
-  >git checkout your_branch
- ```
-* Add upstream and sync  
- ```
-  >git remote add upstream git@github.com:NOAA-EMC/UPP.git   
-  >git fetch upstream  
-  >git merge upstream/develop  
-  >git push origin  
-  ```
-# Add a new variable in UPP
-  Please see [here](https://docs.google.com/document/d/1r2BQtAI33S_zCDh6Ko-aFW0kO79MYILspW31Bw4zE60/edit) for the user guide of adding a new variable in UPP.
-
-An example of this procedure can be found in the public Users Guide at https://upp.readthedocs.io/en/latest/AddNewVariable.html.<br>
-Requests for help with adding new variables can posted on the UPP section of the UFS Forum: https://forums.ufscommunity.org/forum/post-processing
+# Adding a New Variable in UPP
+Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.readthedocs.io/en/latest/AddNewVariable.html) for instructions.
+Requests for help with adding new variables can posted on the [UPP GitHub Discussions board](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
