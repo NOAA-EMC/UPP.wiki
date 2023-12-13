@@ -1,14 +1,16 @@
 ### [Home](HOME)
 
-### [Building UPP](Building-UPP)
+### [Getting Started](Getting-Started)
 
-### [Running UPP](Running-UPP)
+### [Building and Running the UPP](Building-and-Running-the-UPP)
+
+### [Documentation and User Support](Documentation-and-User-Support)
+
+### [Developer Support](UPP-Code-Development)
 
 ### [Branching and Release Strategy](Branching-&-Release-Strategy)
 
-### [UPP Code Development](UPP-Code-Development)
-
-### [UPP Release Notes and Known Issues](UPP-Release-Notes-and-Known-Issues)
+### [Releases](https://github.com/NOAA-EMC/UPP/releases)
 
 ### [GTG Access](GTG-Access)
 
