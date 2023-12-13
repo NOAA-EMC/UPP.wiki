@@ -22,6 +22,7 @@
    >git push -u origin your_feature_branch  
    ```  
 1. Add your changes to the feature branch, commit, and push the changes to your remote repository.
+   - See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. 
 1. [Sync your feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) with latest changes in the authoritative repository's `develop` branch. 
 1. [Run the UPP regression tests](https://github.com/NOAA-EMC/UPP/wiki/Running-RT-Tests) on one of UPP supported platforms (i.e., WCOSS2, Hera, Orion).  
 1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the `develop` branch of the UPP authoritative repository. 
@@ -48,6 +49,7 @@ Procedures are similar to those for the `develop` branch above but include key c
    >git push -u origin your_feature_branch  
    ```  
 1. Add your changes to the feature branch, commit, and push the changes to your remote repository.
+   - See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. 
 1. [Sync your feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) with latest changes in the authoritative repository's corresponding branch (e.g., `release/public-v3`). 
 1. [Run the UPP regression tests](https://github.com/NOAA-EMC/UPP/wiki/Running-RT-Tests) on at least one of the UPP-supported platform (i.e., WCOSS2, Hera, Orion). 
    - If you have access to NOAA's Hera system, developers have the option to use the [DTC regression testing framework](https://github.com/NCAR/UFFDA) for additional testing; this may be requested by code managers as well. This is currently only available for changes proposed to the `develop` branch or any new `release/public*` branches. Contact branch code manager for questions.  
@@ -60,3 +62,6 @@ Typically, changes incorporated directly into the `release/public*` branches wil
 # Adding a New Variable in UPP
 Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.readthedocs.io/en/latest/AddNewVariable.html) for instructions.
 Requests for help with adding new variables can posted on the [UPP GitHub Discussions board](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
+
+# Documenting Your Code
+The UPP uses Doxygen to build [scientific documentation](https://noaa-emc.github.io/UPP/) for the code base. Developers are expected to include a Doxygen-styled comment line for any new variables they add to a file. See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. NOTE: Developers are only responsible for the variables they add to the code and do not need to provide documentation for already-existing but undocumented variables added by others. Fully documenting the UPP is a work in progress, and contributions to this end are welcome but not required. 
