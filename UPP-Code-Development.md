@@ -16,8 +16,10 @@
    >git remote add upstream git@github.com:NOAA-EMC/UPP.git  
    ```  
 
-1. Under your UPP fork, create a feature branch off the `develop` branch. 
+1. Under your UPP fork, create a feature branch off the `upstream/develop` branch. 
    ```
+   >git fetch upstream
+   >git checkout upstream/develop
    >git checkout -b your_feature_branch  
    >git push -u origin your_feature_branch  
    ```  
