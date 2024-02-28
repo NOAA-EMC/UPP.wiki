@@ -54,7 +54,9 @@ Procedures are similar to those for the `develop` branch above but include key c
    ```  
 1. Add your changes to the feature branch, commit, and push the changes to your remote repository.
    - See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. 
-1. [Sync your feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) with latest changes in the authoritative repository's corresponding branch (e.g., `release/public-v3`). 
+1. Sync your feature branch with latest changes in the authoritative repository's corresponding branch (e.g., `release/public-v3`). 
+   * _**On GitHub:**_ [Sync your feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-web-ui) using the "Sync fork" button in the web UI. 
+   * _**On the command line:**_ Run `git pull upstream branchname` (where `branchname` is replaced with the name of your branch) to introduce the latest changes from the desired UPP branch. If there are conflicts, see GitHub's documentation on [resolving a merge conflict](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line). Users will need to visit files where there are conflicts and select which changes to keep or discard. 
 1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the relevant branch of the UPP authoritative repository. 
 1. Add the branch code manager (see list above) as a Reviewer on your PR.  This will notify the UPP code manager of your pull request. They will run the UPP regression tests and merge your changes into the branch in the authoritative UPP repository.
 1. After your pull request is merged into the original repository, delete your feature branch. You may repeat steps 4-10 for any future development. 
