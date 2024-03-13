@@ -91,5 +91,8 @@ Typically, changes incorporated directly into the `release/public*` branches wil
 Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.readthedocs.io/en/latest/AddNewVariable.html) for instructions.
 Requests for help with adding new variables can posted on the [UPP GitHub Discussions board](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
 
+# Testing Your Changes
+The UPP team runs regression tests on all pull requests to ensure that new code changes do not alter results (or that if they do alter results, such changes are reasonable and expected). These tests are run on WCOSS2, Hera, Orion, and Hercules. More platforms may be added in the future. The User's Guide contains instructions on [how to run regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html). Developers are encouraged to run the tests on supported platforms before opening a PR.
+
 # Documenting Your Code
 The UPP uses Doxygen to build [scientific documentation](https://noaa-emc.github.io/UPP/) for the code base. Developers are expected to include a Doxygen-styled comment line for any new variables they add to a file. See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. NOTE: Developers are only responsible for the variables they add to the code and do not need to provide documentation for already-existing but undocumented variables added by others. Fully documenting the UPP is a work in progress, and contributions to this end are welcome but not required. 
