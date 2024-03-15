@@ -9,7 +9,7 @@
 
 # Contribute Changes to the UPP Main Development Branch (`develop`)
 1. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document the changes you plan to contribute to UPP code and why they are needed.
-1. Create a UPP fork from https://github.com/NOAA-EMC/UPP by following the [GitHub documentation](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository) on how to fork a repository. 
+1. Create a UPP fork from https://github.com/NOAA-EMC/UPP by following the GitHub documentation on how to [fork a repository](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository). 
 1. Clone your new UPP fork onto your local system and add the authoritative UPP repository as `upstream`.  
    ```
    >git clone git@github.com:your_github_account/UPP.git 
@@ -39,7 +39,7 @@
         **use `git add` and `git commit` commands to save changes
       > git push -u origin my_branch
       ```
-1. [Run the UPP regression tests](https://github.com/NOAA-EMC/UPP/wiki/Running-RT-Tests) on one of UPP supported platforms (i.e., WCOSS2, Hera, Orion).  
+1. [Run the UPP regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html) on one of the UPP's supported platforms (i.e., WCOSS2, Hera, Orion).  
 1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the `develop` branch of the UPP authoritative repository. 
 1. Notify UPP code manager **Wen Meng** (wen.meng@noaa.gov) or **Hui-ya Chuang** (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the `develop` branch of the original authoritative repository.
 1. After your pull request is merged into the authoritative repository, delete your feature branch. You may repeat steps 4-10 to add additional UPP developments. 
@@ -50,7 +50,7 @@ Changes may be proposed to any `release/public*` branch that is in active develo
 Procedures are similar to those for the `develop` branch above but include key changes to the name of the branch cloned and tests required to ensure platform portability.  
 
 1. Open a new issue at https://github.com/NOAA-EMC/UPP/issues and briefly document the changes you plan to contribute to UPP code and why they are needed.
-1. Create a UPP fork from https://github.com/NOAA-EMC/UPP by following the [GitHub documentation](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository) on how to fork a repository. 
+1. Create a UPP fork from https://github.com/NOAA-EMC/UPP by following the GitHub documentation on how to [fork a repository](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository). 
 1. Clone your new UPP fork onto your local system and add the authoritative UPP repository as `upstream`.  
    ```
    >git clone git@github.com:your_github_account/UPP.git 
@@ -73,17 +73,16 @@ Procedures are similar to those for the `develop` branch above but include key c
       > cd my_UPP_clone
       > git remote add upstream git@github.com:NOAA-EMC/UPP.git
       > git fetch upstream
-      > git merge upstream/develop
+      > git merge upstream/release/public-v3
         **manually solve conflicts
       > git submodule update --init --recursive
         **use `git add` and `git commit` commands to save desired changes
       > git push -u origin my_branch
       ```
 
-In that way, I could run testing for fortran code change before push commit to the github.
 1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the relevant branch of the UPP authoritative repository. 
 1. Add the branch code manager (see list above) as a Reviewer on your PR.  This will notify the UPP code manager of your pull request. They will run the UPP regression tests and merge your changes into the branch in the authoritative UPP repository.
-1. After your pull request is merged into the original repository, delete your feature branch. You may repeat steps 4-10 for any future development. 
+1. After your pull request is merged into the original repository, delete your feature branch. You may repeat steps 4-9 for any future development. 
 
 Typically, changes incorporated directly into the `release/public*` branches will be merged into the `develop` branch by code managers after the public release. If a change is considered an essential bug fix needed in the `develop` branch as well, code managers will work with the developer to facilitate that process.
 
