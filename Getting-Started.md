@@ -64,4 +64,4 @@ zlib | https://github.com/madler/zlib |1.2.13
 libpng | http://www.libpng.org/pub/png/libpng.html | 1.6.37
 
 ## Using the UPP
-To build and run the UPP, visit []Building and Running the UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-and-Running-the-UPP).
+To build and run the UPP, visit [Building and Running the UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-and-Running-the-UPP).
