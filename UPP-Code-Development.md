@@ -6,6 +6,7 @@
 * [Adding a New Variable in UPP](#adding-a-new-variable-in-upp)
 * [Testing Your Changes](#testing-your-changes)
 * [Documenting Your Code](#documenting-your-code)
+* [Troubleshooting](#troubleshooting)
 
 # Code Managers
 * NCEP production suite implementation branches - **develop**, **master**, release/gefs(gfs)*:  
@@ -104,3 +105,6 @@ The UPP team runs regression tests on all pull requests to ensure that new code 
 
 # Documenting Your Code
 The UPP uses Doxygen to build [scientific documentation](https://noaa-emc.github.io/UPP/) for the code base. Developers are expected to include a Doxygen-styled comment line for any new variables they add to a file. See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. NOTE: Developers are only responsible for the variables they add to the code and do not need to provide documentation for already-existing but undocumented variables added by others. Fully documenting the UPP is a work in progress, and contributions to this end are welcome but not required. 
+
+# Troubleshooting
+View the list of [NetCDF error codes](https://docs.unidata.ucar.edu/netcdf-c/current/nc-error-codes.html) as a starting point when trying to troubleshoot nondescript error messages. 
