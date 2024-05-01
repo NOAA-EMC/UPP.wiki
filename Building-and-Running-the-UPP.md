@@ -9,14 +9,14 @@ UPP users can check out the `develop` branch or any release branch and build the
 Users should replace `name-of-branch` in the `clone` command with the name of an actual branch or tag (e.g., `develop`, `upp_v11.0.0`). 
 The executable `upp.x` will appear under `exec/`. 
 
-Additional installation details can be found in the [User's Guide](https://upp.readthedocs.io/en/latest/Installation.html). 
+Additional details can be found in the [User's Guide](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/BuildingUPP.html). 
 
 ***
 ## How to Run the UPP
-A step-by-step guide to running standalone UPP (not part of an application) can be found in the latest [UPP Users Guide](https://upp.readthedocs.io/en/latest/). When running UPP as part of an application (e.g., UFS SRW or MRW Apps, operational workflows, etc.), please refer to application documentation for running UPP as part of that system. 
+A step-by-step guide to running standalone UPP (not part of an application) can be found in the [UPP User's Guide](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/RunningUPP.html). When running UPP as part of an application (e.g., UFS SRW or MRW Apps, operational workflows, etc.), please refer to application documentation for running UPP as part of that system. 
 
 ## itag templates
-Below are a few examples of itags used for running different applications. Please see the [UPP Users Guide](https://upp.readthedocs.io/en/latest/InputsOutputs.html#input-files) for more information about itags.
+Below are a few examples of itags used for running different applications. Please see the [UPP User's Guide](https://upp.readthedocs.io/en/latest/InputsOutputs.html#input-files) for more information about itags.
 
 * itag for processing RRFS 
 ```
