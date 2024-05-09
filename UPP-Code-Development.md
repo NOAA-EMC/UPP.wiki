@@ -91,20 +91,20 @@ Procedures are similar to those for the `develop` branch above but include key c
       ```
 
 1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the relevant branch of the UPP authoritative repository. 
-1. Add the branch code manager (see list above) as a Reviewer on your PR.  This will notify the UPP code manager of your pull request. They will run the UPP regression tests and merge your changes into the branch in the authoritative UPP repository.
+1. Add the branch code manager (see [list above](#code-managers)) as a Reviewer on your PR.  This will notify the UPP code manager of your pull request. They will run the UPP regression tests and merge your changes into the branch in the authoritative UPP repository.
 1. After your pull request is merged into the original repository, delete your feature branch. You may repeat steps 4-9 for any future development. 
 
 Typically, changes incorporated directly into the `release/public*` branches will be merged into the `develop` branch by code managers after the public release. If a change is considered an essential bug fix needed in the `develop` branch as well, code managers will work with the developer to facilitate that process.
 
 # Adding a New Variable in UPP
-Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.readthedocs.io/en/latest/AddNewVariable.html) for instructions.
+Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.readthedocs.io/en/develop/CustomizingTheUPP/AddNewVariable.html) for instructions.
 Requests for help with adding new variables can posted on the [UPP GitHub Discussions board](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
 
 # Testing Your Changes
 The UPP team runs regression tests on all pull requests to ensure that new code changes do not alter results (or that if they do alter results, such changes are reasonable and expected). These tests are run on WCOSS2, Hera, Orion, and Hercules. More platforms may be added in the future. The User's Guide contains instructions on [how to run regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html). Developers are encouraged to run the tests on supported platforms before opening a PR.
 
 # Documenting Your Code
-The UPP uses Doxygen to build [scientific documentation](https://noaa-emc.github.io/UPP/) for the code base. Developers are expected to include a Doxygen-styled comment line for any new variables they add to a file. See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. NOTE: Developers are only responsible for the variables they add to the code and do not need to provide documentation for already-existing but undocumented variables added by others. Fully documenting the UPP is a work in progress, and contributions to this end are welcome but not required. 
+The UPP uses Doxygen to build [scientific documentation](https://noaa-emc.github.io/UPP/) for the code base. Developers are expected to include a Doxygen-styled comment line for any new variables they add to a file. See the [Doxygen Documentation slides](https://github.com/NOAA-EMC/UPP/wiki/DoxygenDocumentation.pdf) for information on documenting any new variables added to the code. **NOTE:** _**Developers are only responsible for the variables they add to the code**_ and do not need to provide documentation for already-existing but undocumented variables added by others. Fully documenting the UPP is a work in progress, and contributions to this end are welcome but not required. 
 
 # Troubleshooting
 View the list of [NetCDF error codes](https://docs.unidata.ucar.edu/netcdf-c/current/nc-error-codes.html) as a starting point when trying to troubleshoot nondescript error messages. 
