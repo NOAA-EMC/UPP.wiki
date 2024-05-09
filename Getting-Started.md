@@ -40,28 +40,27 @@ Currently, all prerequisite libraries are built via [spack-stack](https://github
 Library name | source       | version
 ------------ | -------------|--------
 bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.4.1 | 
-SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.3.3 |
-IP | https://github.com/NOAA-EMC/NCEPLIBS-ip | 4.3.0 |
-w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.10.0 |
-nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.4 |
 g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.4.5 |
 g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.10.2 |
-wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.2.0 |
+IP | https://github.com/NOAA-EMC/NCEPLIBS-ip | 4.3.0 |
+nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.4 |
 sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.3.2 |
-sfcio | https://github.com/NOAA-EMC/NCEPLIBS-sfcio | 1.4.1 |
+SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.5.0 |
+w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.10.0 |
+wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.2.0 |
 
 **Third-Party Packages**
 
 Library name | source       | version| 
 ------------ | -------------|--------
-crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.4.0
-parallelio | https://github.com/NCAR/ParallelIO | 2.5.10 
-netcdf-c | https://downloads.unidata.ucar.edu/netcdf/ | 4.9.2
-netcdf-fortran | https://downloads.unidata.ucar.edu/netcdf/ | 4.6.0
+crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.4.0.1
 HDF5-parallel | https://support.hdfgroup.org/downloads/index.html | 1.14.0
 jasper | https://github.com/mdadams/jasper | 2.0.32
-zlib | https://github.com/madler/zlib |1.2.13
 libpng | http://www.libpng.org/pub/png/libpng.html | 1.6.37
+parallelio | https://github.com/NCAR/ParallelIO | 2.5.10 
+netcdf-c | https://downloads.unidata.ucar.edu/netcdf/ | 4.9.2
+netcdf-fortran | https://downloads.unidata.ucar.edu/netcdf/ | 4.6.1
+zlib | https://github.com/madler/zlib |1.2.13
 
 ## Using the UPP
 To build and run the UPP, visit [Building and Running the UPP](https://github.com/NOAA-EMC/UPP/wiki/Building-and-Running-the-UPP).
