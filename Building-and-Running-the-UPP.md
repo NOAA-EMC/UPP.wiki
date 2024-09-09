@@ -2,7 +2,7 @@
 
 UPP users can check out the `develop` branch or any release branch and build the UPP executable on WCOSS2 and [other supported systems](https://github.com/NOAA-EMC/UPP/wiki/Getting-Started#levels-of-support) (e.g., Hera, Orion) by running:
 ```
-> git clone -b name-of-branch https://github.com/NOAA-EMC/UPP
+> git clone -b name-of-branch https://github.com/NOAA-EMC/UPP.git
 > cd tests
 > ./compile_upp.sh
 ```
@@ -13,10 +13,10 @@ Additional details can be found in the [User's Guide](https://upp.readthedocs.io
 
 ***
 ## How to Run the UPP
-A step-by-step guide to running standalone UPP (not part of an application) can be found in the [UPP User's Guide](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/RunningUPP.html). When running the UPP as part of an application (e.g., UFS SRW or MRW Apps, operational workflows, etc.), please refer to application documentation for running the UPP as part of that system. 
+A step-by-step guide to running standalone UPP (not part of an application) can be found in the [UPP User's Guide](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/RunningUPP.html). When running the UPP as part of an application (e.g., UFS [SRW](https://github.com/ufs-community/ufs-srweather-app) or MRW Apps, operational workflows, etc.), please refer to application documentation for running the UPP as part of that system. 
 
 ## itag templates
-Below are a few examples of itags used for running different applications. Please see the [UPP User's Guide](https://upp.readthedocs.io/en/latest/InputsOutputs.html#input-files) for more information about itags.
+Below are a few examples of itags used for running different applications. Please see the [UPP User's Guide](https://upp.readthedocs.io/en/latest/InputsOutputs.html#itag) for more information about itags.
 
 * itag for processing RRFS 
 ```
