@@ -16,7 +16,7 @@ Domingo Munoz-Esparza (domingom@ucar.edu) and Jason Craig (jcraig@ucar.edu)
      git -c submodule."post_gtg.fd".update=checkout submodule update --init --recursive
      ```
 
-If you have been previously granted access to the GTG repository, these procedures will populate the code in to UPP/sorc/ncep_post.fd/post_gtg.fd directory.  
+If you have been previously granted access to the GTG repository, these procedures will populate the code in to `UPP/sorc/ncep_post.fd/post_gtg.fd` directory.  
 
 ## How to build UPP executable for generating GTG product
 
