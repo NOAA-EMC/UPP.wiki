@@ -6,9 +6,9 @@ The [UPP User's Guide](https://upp.readthedocs.io/en/develop/) has the most comp
 
 | Version | Description |
 | :---    | :--- |
-| [Release upp-srw-v2.2.0](https://upp.readthedocs.io/en/upp-srw-v2.2.0-docs/) | Documentation to accompany the Short-Range Weather (SRW) App v2.2.0 release. |
+| [Release upp-srw-v2.2.0](https://upp.readthedocs.io/en/upp-srw-v2.2.0-docs/) | Documentation to accompany the [Short-Range Weather (SRW) App v2.2.0](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) release. |
 | [Release v11.0.0](https://upp.readthedocs.io/en/upp_v11.0.0/) | Documentation for the v11.0.0 standalone release. |
-| [Develop Branch](https://upp.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. |
+| [Develop Branch](https://upp.readthedocs.io/en/develop/) | Documentation for the head of the `develop` branch. This may have gaps and errors. |
 
 Technical code-level documentation is available at: https://noaa-emc.github.io/UPP/.
 
@@ -16,5 +16,5 @@ Technical code-level documentation is available at: https://noaa-emc.github.io/U
 
 The Earth Prediction Innovation Center (EPIC) website includes [Technical FAQs](https://epic.noaa.gov/technical-faqs/) and [Tutorials](https://epic.noaa.gov/tutorials/) that can help users get started with UFS applications and components. 
 
-For more information about community releases, please visit the [EPIC UPP page](https://epic.noaa.gov/unified-post-processor/), where you can find detailed information about the community version of UPP, download information, online tutorials and users guides, as well as user support. 
+For more information about community releases, please visit the [EPIC UPP page](https://epic.noaa.gov/unified-post-processor/), where you can find detailed information about the community version of the UPP, download information, online tutorials and user guides, as well as user support. 
 
