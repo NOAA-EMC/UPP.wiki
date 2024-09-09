@@ -15,6 +15,7 @@ The UPP should be able to run on any UNIX-based platform (e.g., Mac, Linux) that
 Building and running UPP v11.0.0 has been tested and is supported on the following pre-configured platforms:
 - Hera
 - Orion
+- Hercules
 
 Currently, UPP code managers explicitly support the following platforms:
 
@@ -33,15 +34,15 @@ Notes:
 - UPP code managers do not have access to S4 and can provide only limited support. However, there are active developers on S4 who have contributed a modulefile for use on that system.  
 
 ## Prerequisite Libraries
-Currently, all prerequisite libraries are built via [spack-stack](https://github.com/JCSDA/spack-stack) or [HPC-stack](https://github.com/NOAA-EMC/hpc-stack). The most updated list of modules can be viewed in the [modulefiles directory](https://github.com/NOAA-EMC/UPP/tree/develop/modulefiles). The [upp_common.lua](https://github.com/NOAA-EMC/UPP/blob/develop/modulefiles/upp_common.lua) modulefile contains modules used by all platforms that run UPP. Each machine's modulefile contains additional information on module versions specific to that platform. If building UPP on a platform not listed above and supported through the `compile_upp.sh` script, the user must first install spack-stack or hpc-stack and add the proper modulefiles to the UPP directory tree under `UPP/modulefiles`. Users on a non-Level-1 system should look at the modulefile for the system whose architecture most closely resembles their own system’s architecture.
+Currently, all prerequisite libraries are built via [spack-stack](https://github.com/JCSDA/spack-stack). The most updated list of modules can be viewed in the [modulefiles directory](https://github.com/NOAA-EMC/UPP/tree/develop/modulefiles). The [upp_common.lua](https://github.com/NOAA-EMC/UPP/blob/develop/modulefiles/upp_common.lua) modulefile contains modules used by all platforms that run the UPP. Each machine's modulefile contains additional information on module versions specific to that platform. If building UPP on a platform not listed above and supported through the `compile_upp.sh` script, the user must first install spack-stack and add a modulefile for it in the UPP directory tree under `UPP/modulefiles`. Users on a non-Level-1 system should look at the modulefile for the system whose architecture most closely resembles their own system’s architecture for an example.
 
 **NCEPLIBS**
 
 Library name | source       | version
 ------------ | -------------|--------
 bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.4.1 | 
-g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.4.5 |
-g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.10.2 |
+g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.5.1 |
+g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.13.0 |
 IP | https://github.com/NOAA-EMC/NCEPLIBS-ip | 4.3.0 |
 nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.4 |
 sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.3.2 |
