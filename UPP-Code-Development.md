@@ -49,7 +49,7 @@
         **use `git add` and `git commit` commands to save changes
       > git push -u origin my_branch
       ```
-1. [Run the UPP regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html) on one of the UPP's supported platforms (i.e., WCOSS2, Hera, Orion).  
+1. [Run the UPP regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html) on one of the UPP's supported platforms (i.e., WCOSS2, Hera, Orion, Hercules).  
 1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the `develop` branch of the UPP authoritative repository. 
 1. Notify UPP code manager **Wen Meng** (wen.meng@noaa.gov) or **Hui-ya Chuang** (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the `develop` branch of the original authoritative repository.
 1. After your pull request is merged into the authoritative repository, delete your feature branch. You may repeat steps 4-10 to add additional UPP developments. 
@@ -98,7 +98,7 @@ Typically, changes incorporated directly into the `release/public*` branches wil
 
 # Adding a New Variable in UPP
 Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.readthedocs.io/en/develop/CustomizingTheUPP/AddNewVariable.html) for instructions.
-Requests for help with adding new variables can posted on the [UPP GitHub Discussions board](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
+Requests for help with adding new variables can posted on the [UPP GitHub Discussions forum](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
 
 # Testing Your Changes
 The UPP team runs regression tests on all pull requests to ensure that new code changes do not alter results (or that if they do alter results, such changes are reasonable and expected). These tests are run on WCOSS2, Hera, Orion, and Hercules. More platforms may be added in the future. The User's Guide contains instructions on [how to run regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html). Developers are encouraged to run the tests on supported platforms before opening a PR.
