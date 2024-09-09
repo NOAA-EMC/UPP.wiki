@@ -6,9 +6,9 @@ A new branch is created when an application or operational implementation is rea
 
 ## Naming Conventions
 
-Each application may have their own naming convention for their respective releases branches and/or release tags. Generally, release branches should be called "release/_application-name-and-version_". For example, the UFS release branches are called release/public-v#. 
+Each application may have their own naming convention for their respective release branches and/or release tags. Generally, release branches should be called "release/_application-name-and-version_". For example, the UFS release branches are called release/public-v#. 
 
-The authoritative UPP releases have the following tag naming convention: upp_vX.Y.Z. 
+The authoritative UPP standalone releases have the following tag naming convention: upp_vX.Y.Z. 
 
 ## Versions
 
