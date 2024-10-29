@@ -58,7 +58,6 @@ crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.4.0.1
 HDF5-parallel | https://support.hdfgroup.org/downloads/index.html | 1.14.0
 jasper | https://github.com/mdadams/jasper | 2.0.32
 libpng | http://www.libpng.org/pub/png/libpng.html | 1.6.37
-parallelio | https://github.com/NCAR/ParallelIO | 2.5.10 
 netcdf-c | https://downloads.unidata.ucar.edu/netcdf/ | 4.9.2
 netcdf-fortran | https://downloads.unidata.ucar.edu/netcdf/ | 4.6.1
 zlib | https://github.com/madler/zlib |1.2.13
