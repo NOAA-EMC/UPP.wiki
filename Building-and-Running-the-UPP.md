@@ -35,12 +35,12 @@ KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.
 * itag for processing HAFS
 ```
 &model_inputs
-fileName='/u/Wen.Meng/noscrubd/ncep_post/post_regression_test_new/data_in/dynf009.nc'
+fileName='$homedir/data_in/hafs/atmf${fhr}.nc'
 IOFORM='netcdf'
 grib='grib2'
-DateStr='2020-08-25_21:00:00'
+DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
 MODELNAME='FV3R'
-fileNameFlux='/u/Wen.Meng/noscrubd/ncep_post/post_regression_test_new/data_in/phyf009.nc'
+fileNameFlux='$homedir/data_in/hafs/sfcf${fhr}.nc'
 /
 &NAMPGB
 KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,30.,20.,10.,7.,5.,3.,2.,1.,
@@ -58,7 +58,8 @@ SUBMODELNAME='RTMA'
 fileNameFlux='$homedir/data_in/3drtma/phyf${fhr}.nc'
 /
 &NAMPGB
-KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,55@@@           
+KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,55@@@   
+/        
 ```
 * itag for processing GFS/GEFS
 ```
@@ -72,4 +73,5 @@ fileNameFlux='$homedir/data_in/gfs/gfs.t${cyc}z.sfcf${fhr}.nc'
 /
 &NAMPGB
 KPO=57,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,40.,30.,20.,15.,10.,7.,5.,3.,2.,1.,0.7,0.4,0.2,0.1,0.07,0.04,0.02,0.01,rdaod=.true.,
+/
 ```
