@@ -38,7 +38,7 @@ KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.
 fileName='$homedir/data_in/hafs/atmf${fhr}.nc'
 IOFORM='netcdf'
 grib='grib2'
-DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
+DateStr='2022-09-28_00:00:00'
 MODELNAME='FV3R'
 fileNameFlux='$homedir/data_in/hafs/sfcf${fhr}.nc'
 /
