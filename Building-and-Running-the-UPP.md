@@ -49,16 +49,16 @@ KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.
 * itag for processing 3DRTMA
 ```
 &model_inputs
-fileName='/u/Wen.Meng/noscrubd/ncep_post/post_regression_test_new/data_in/3drtma/rtma3d.t0000z.wrf_inout.nc'
+fileName='$homedir/data_in/3drtma/dynf${fhr}.nc'
 IOFORM='netcdf'
 grib='grib2'
-DateStr='2020-11-30_00:00:00'
-MODELNAME='RAPR'
+DateStr='2023-04-04_00:00:00'
+MODELNAME='FV3R'
 SUBMODELNAME='RTMA'
+fileNameFlux='$homedir/data_in/3drtma/phyf${fhr}.nc'
 /
 &NAMPGB
-KPO=47,PO=2.,5.,7.,10.,20.,30.,50.,70.,75.,100.,125.,150.,175.,200.,225.,250.,275.,300.,325.,350.,375.,400.,425.,450.,475.,500.,525.,550.,575.,600.,625.,650.,675.,700.,725.,750.,775.,800.,825.,850.,875.,900.,925.,950.,975.,1000.,1013.2
-/
+KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,55@@@           
 ```
 * itag for processing GFS/GEFS
 ```
