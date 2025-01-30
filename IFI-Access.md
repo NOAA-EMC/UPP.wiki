@@ -23,7 +23,7 @@ Paul Prestopnik (prestop@ucar.edu) - NCAR
    \* Please do not distribute the IFI code to the public.
 
 ## How to build UPP executable for generating IFI product
-There are two options:
+There are three options:
 
 1. **Internal build: Check out IFI code and build along with the general UPP code. This feature should be used on WCOSS2.**
    ```
@@ -33,6 +33,18 @@ There are two options:
    You would expect the following messages from your build log: 
    ```
    Building IFI inside the post.
+   Enabling USE_IFI in the post.
+   ```
+
+1. **Internal build with libIFI test programs. In addition to the internal build (above) this instructs libIFI to compile its own test programs.**
+   ```
+   cd UPP/tests
+   ./compile_upp.sh -I -B
+   ```
+   You would expect the following messages from your build log: 
+   ```
+   Building IFI inside the post.
+   Building libIFI FIP2-lookalike and test programs.
    Enabling USE_IFI in the post.
    ```
 
