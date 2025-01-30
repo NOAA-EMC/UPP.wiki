@@ -36,7 +36,7 @@ There are three options:
    Enabling USE_IFI in the post.
    ```
 
-1. **Internal build with libIFI test programs. In addition to the internal build (above) this instructs libIFI to compile its own test programs.**
+1. **Internal build with libIFI test programs. In addition to the internal build (above), this instructs libIFI to compile its own test programs.**
    ```
    cd UPP/tests
    ./compile_upp.sh -I -B
