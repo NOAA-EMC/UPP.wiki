@@ -25,7 +25,7 @@ Paul Prestopnik (prestop@ucar.edu) - NCAR
 ## How to build UPP executable for generating IFI product
 There are three options:
 
-1. **Internal build: Check out IFI code and build along with the general UPP code. This feature should be used on WCOSS2.**
+1. **Internal build: Check out IFI code and build along with the general UPP code.**
    ```
    cd UPP/tests
    ./compile_upp.sh -I
@@ -48,7 +48,8 @@ There are three options:
    Enabling USE_IFI in the post.
    ```
 
-1. **External build: Build with pre-installed IFI library (access for authorized users only). This feature should be used on Hera, Orion, and Acorn.**
+1. **External build: Build with pre-installed IFI library (access for authorized users only). This is only available on Acorn, Hera, and Jet.**
+   *Note: Preinstalled libraries aren't allowed on WCOSS Cactus and Dogwood for security reasons. On those machines, we must use the internal builds.*
    ```
    cd UPP/tests
    ./compile_upp.sh -i
