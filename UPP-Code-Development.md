@@ -51,7 +51,7 @@
       ```
 1. [Run the UPP regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html) on one of the UPP's supported platforms (i.e., WCOSS2, Hera, Orion, Hercules).  
 1. [Create a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to submit the changes from your feature branch to the `develop` branch of the UPP authoritative repository. 
-1. Notify UPP code manager **Wen Meng** (wen.meng@noaa.gov) or **Hui-ya Chuang** (hui-ya.chuang@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the `develop` branch of the original authoritative repository.
+1. Notify UPP code manager **Wen Meng** (wen.meng@noaa.gov) or **Benjamin Blake** (benjamin.blake@noaa.gov) for your pull request. They will run the UPP regression tests and merge your changes into the `develop` branch of the original authoritative repository.
 1. After your pull request is merged into the authoritative repository, delete your feature branch. You may repeat steps 4-10 to add additional UPP developments. 
 
 # Contribute Changes to Other UPP Branches
