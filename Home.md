@@ -17,7 +17,7 @@ Please see the [Documentation and User Support](Documentation-and-User-Support) 
 ## Developer Support
 Please see the [UPP Code Development](https://github.com/NOAA-EMC/UPP/wiki/UPP-Code-Development) page for information on contributing an enhancement or bug fix to UPP Code.
 
-The latest `develop` branch updates are tracked in [Issue #985](https://github.com/NOAA-EMC/UPP/issues/985).
+The latest `develop` branch updates are tracked in [Issue #1222](https://github.com/NOAA-EMC/UPP/issues/1222).
 
 Users may also find the [UPP Branching and Release Strategy](https://github.com/NOAA-EMC/UPP/wiki/Branching-&-Release-Strategy) informative.
 
