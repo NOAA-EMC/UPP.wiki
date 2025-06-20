@@ -101,7 +101,48 @@ Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.r
 Requests for help with adding new variables can be posted on the [UPP GitHub Discussions forum](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
 
 # Testing Your Changes
-The UPP team runs regression tests on all pull requests to ensure that new code changes do not alter results (or that if they do alter results, such changes are reasonable and expected). These tests are run on WCOSS2, Hera, Orion, and Hercules. More platforms may be added in the future. The User's Guide contains instructions on [how to run regression tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/TestingUPP.html). Developers are encouraged to run the tests on supported platforms before opening a PR.
+
+To run the full regression test (RT) suite in preparation for opening a pull request (PR):
+
+1. Navigate to the local clone of your UPP fork containing the changes you would like to introduce, and run the included RT script within `/ci`:
+
+   ```bash
+   cd /path/to/UPP/ci
+   nohup ./rt.sh -a <my_account> -r $PWD/rundir -t $PWD/../ &
+   ```
+
+   where `my_account` is the name of an account where you have permissions to run jobs. The terminal will print a message like:
+
+   ```
+   nohup: ignoring input and appending output to ‘nohup.out’
+   ```
+
+   The user can continue to issue commands in the Terminal while the RTs run in the background.
+
+> **Note**  
+> The time it takes for tests to run is queue-dependent. RTs can take as little as half an hour to run, but on machines with long queue times, it can take several hours to complete the full set of tests.
+
+1. Check `rt.log.<machine>/nohup.out` for a short summary of any changes in results. The tests are finished when there are 16 timestamps and a final results summary (e.g., “No changes in test results detected.”).
+
+- The `/work` directory generated in `UPP/ci` contains `out.post.<test_name>` files, which list output from each test, including any unexpected errors during runtime.
+- The `/rundir` directory generated within `UPP/ci` will include test case results, and `.diff` files located within each test’s directory will outline changes in fields with the current baselines.
+- Confirm expected changes within the run directory `.diff` files if any are present.
+  - Changes in the `rap_pe_test` case only consisting of field 708 Convective Cloud Layer may be ignored; this is a known bug and will always be present within the `WRFPRS.diff` file.
+
+---
+
+## Additional Configuration
+
+For repeated regression test runs, users can edit the `rt.sh` file and disable the specified test cases by changing their respective values to `no.` Users can disable the build step as well with the same value for the build variable above the tests. Be sure to enable all test cases and build settings and conduct a full RT run in preparation for a pull request so that code managers (CMs) can confirm all changes in results are expected and consistent with the developer’s results.
+
+`rt.sh` supports additional configuration of the regression tests using the following options:
+
+- `w` — specify the work directory for test case job output  
+- `r` — specify the run directory containing baselines and `.diff` files for result comparison
+
+The following are legacy options and may be ignored by developers: `-b`, `-u`, `-c`, `-t`.
+
+
 **Attention:**
 NWS has a strict timeline on operational product delivery. Therefore, UPP code managers request developers
 perform timing and memory usages tests.  If your updates outstandingly increase run time or significantly impact memory usage, they may not be approved by UPP code managers.
