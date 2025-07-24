@@ -1,37 +1,45 @@
 #!/bin/ksh
 #
-set -x
-#--------------------------------------------------------
-# Updates:
-#
-# August 2005: Hui-Ya Chuang, NCEP: This script uses 
-# NCEP's Unipost to post processes WRF native model 
-# output, and uses copygb to horizontally interpolate posted 
-# output from native A-E to a regular projection grid. 
-#
-# July 2006: Meral Demirtas, NCAR/DTC: Added new "copygb" 
-# options and revised some parts for clarity. 
-#
-# April 2015: Modified to run NMM-B/NEMS, KRF(DTC)
-#
-# January 2019: Modified to remove NMMB/NMM and add FV3, TH (DTC)
-# 
-# October 2019: Modified for new unified build system;
-#               ndate.exe and copygb.exe have been removed
-#
-# October 2020: Modified to remove WRF and grib1; Add FV3LAM
-#               Updates for cmake build, Change exec name             
-#
-# May 2022: Modified to remove binarynemsiompiio; 
-#           Added netcdfpara; Removed netcdf;
-#           Changed UPP directory name and path             
-#
-# June 2022: Add 2D decomposition capabilities, TH (DTC)
+
 #--------------------------------------------------------
 #
 # This script runs the stand-alone community version of UPP
 #
 #--------------------------------------------------------
+
+help(){
+  set +x # Silence excess printouts
+  echo
+  echo "Usage: $0 -c <compiler> | -m <machine>"
+  echo
+  echo "  -c  Set compiler: intel | intelllvm"
+  echo "  -h  Show this help"
+  echo "  -m  Set machine: hera | hercules | orion | ursa"
+  echo "  -v  verbose output"
+  echo
+}
+
+#----------------------------------------------------------------------
+# Parse command line options
+#----------------------------------------------------------------------
+
+while getopts ":c:hm:v" opt;
+do
+  case $opt in
+    c) COMPILER=$( echo ${OPTARG} | tr '[:upper:]' '[:lower:]' )
+       echo "Compiler: ${COMPILER}" ;;
+    m) MACHINE=$( echo ${OPTARG} | tr '[:upper:]' '[:lower:]' ) 
+       echo "Machine: ${MACHINE}" ;;
+    h) help
+       exit ;;
+    v) set -x ;;
+    :) echo "Error: Required argument not provided." 
+       help 
+       exit 1 ;;
+    \?) echo "Error: invalid option -${OPTARG}. Exiting..."
+        exit 1 ;;
+  esac
+done
 
 #----------------------------------------------------------------------------------
 #--- USER EDIT DESCIPTIONS --------------------------------------------------------
@@ -122,6 +130,20 @@ export MP_LABELIO=yes
 #----------------------------------------------------------------------
 # Do some checks for directory/executable existence, user input, etc.
 #----------------------------------------------------------------------
+
+if [[ ! ${COMPILER} ]]; then
+  echo "ERROR: Must set compiler type! Valid options are \"intel\" or \"intelllvm\""
+  exit 1
+elif [[ ${COMPILER} != "intel" && ${COMPILER} != "intelllvm" ]]; then
+  echo 'ERROR: Compiler choices are "intel" or "intelllvm"'
+  exit 1
+fi
+
+if [[ ${MACHINE} != "hera" && ${MACHINE} != "hercules" && ${MACHINE} != "orion" && ${MACHINE} != "ursa" ]]; then
+  echo "WARNING: Running on an unsupported platform! Check that all required modules are loaded."
+fi
+
+
 if [ ! -d ${POSTEXEC} ]; then
   echo "ERROR: POSTEXEC, '${POSTEXEC}', does not exist"
   exit 1
@@ -184,6 +206,17 @@ fi
 #----------------------------------------------------------------------
 #  Begin work
 #----------------------------------------------------------------------
+
+# Load modulefiles
+
+module use ${UPP_HOME}/modulefiles
+
+if [[ ! ${MACHINE} || ! ${COMPILER} ]]; then
+  echo "Attempting to load modules for unsupported system."
+  module load upp_common
+else
+  module load ${MACHINE}_${COMPILER}
+fi
 
 # cd to working directory
 cd ${DOMAINPATH}/postprd
@@ -360,10 +393,10 @@ fi
 # The prefixes are given in the postcntrl.xml file datset variable (GRIB2)
 
 if [[ ${model} == "GFS" ]]; then
-   mv GFSPRS.GrbF${fhr} GFSPRS.${fhour}
+   cp ${modelDataPath}/GFSPRS.GrbF${fhr} GFSPRS.${fhour}
 elif [ ${model} == "LAM" ]; then
-   mv NATLEV${fhr}.tm00 NATLEV.${fhour}
-   mv PRSLEV${fhr}.tm00 PRSLEV.${fhour}
+   cp ${modelDataPath}/NATLEV${fhr}.tm00 NATLEV.${fhour}
+   cp ${modelDataPath}/PRSLEV${fhr}.tm00 PRSLEV.${fhour}
 fi
 
 #
@@ -396,3 +429,4 @@ done
 date
 echo "End of Output Job"
 exit
+
