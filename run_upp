@@ -144,14 +144,14 @@ fi
 
 if [ ${model} == "GFS" ]; then
    if [ ${inFormat} == "netcdfpara" ]; then
-      echo "Check: You are using 'model' 'inFormat'!"
+      echo "Check: You are using ${model} ${inFormat}!"
    else
       echo "ERROR: 'inFormat' must be 'netcdfpara' for GFS model output. Exiting... "
       exit 1
    fi
 elif [ ${model} == "LAM" ]; then
    if [ ${inFormat} == "netcdfpara" ]; then
-      echo "Check: You are using 'model' 'inFormat'!"
+      echo "Check: You are using ${model} ${inFormat}!"
    else
       echo "ERROR: 'inFormat' must be 'netcdfpara' for LAM  model output. Exiting... "
       exit 1
@@ -292,8 +292,7 @@ DD=`echo $NEWDATE | cut -c7-8`
 HH=`echo $NEWDATE | cut -c9-10`
 iHH=`echo $startdate | cut -c9-10`
 
-echo 'NEWDATE' $NEWDATE
-echo 'YY' $YY
+echo 'DATE' $NEWDATE
 
 # Create model file name (inFileName)
 if [ ${model} == "GFS" ]; then
