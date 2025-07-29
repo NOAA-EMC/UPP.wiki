@@ -47,7 +47,7 @@ done
 # https://upp.readthedocs.io/en/latest/
 #----------------------------------------------------------------------------------
 # TOP_DIR       : Top level directory for building and running UPP
-# DOMAINPATH    : Working directory for this run.
+# POSTPRD_DIR   : The location of the post-processing working directory, traditionally named "postprd".
 # UPP_HOME      : Location of the UPP directory
 # POSTEXEC      : Location of the UPP executable
 # modelDataPath : Location of the model output data files to be post-processed
@@ -76,14 +76,15 @@ done
 #----------------------------------------------------------------------------------
 
 # Set relevant paths and data information
-# This script assumes you created a directory $DOMAINPATH/postprd
-# as recommended in the users guide where UPP will output.
+# This script assumes you created a directory named "postprd"
+# as recommended in the users guide, where UPP will output.
 export TOP_DIR=/home/username
-export DOMAINPATH=${TOP_DIR}/test_case
+export POSTPRD_DIR=${TOP_DIR}/postprd
 export UPP_HOME=${TOP_DIR}/UPP
 export POSTEXEC=${UPP_HOME}/tests/install/bin
 export modelDataPath=/path/to/model/data
-export txtCntrlFile=${DOMAINPATH}/parm/postxconfig-NT-GFS.txt
+export txtCntrlFile=${UPP_HOME}/parm/postxconfig-NT-GFS.txt
+export CRTMDIR=${UPP_HOME}/crtm/fix
 
 # Specify model ("GFS" or "LAM" in upper case)
 export model="GFS"
@@ -102,6 +103,11 @@ export incrementhr=03
 
 # Single processor  command example
 export RUN_COMMAND="${POSTEXEC}/upp.x "
+
+# On HPCs with Slurm, the following command may be more successful:
+# Change the <account_name> to an account where you can charge computational resources. 
+# "-n 4" can be changed to a different number of tasks. 
+# export RUN_COMMAND="srun -A <account_name> -n 4 ${POSTEXEC}/upp.x "
 
 # Parallel command examples:
 # export RUN_COMMAND="mpirun -np 1 ${POSTEXEC}/upp.x "
@@ -188,8 +194,8 @@ else
    echo "${outFormat} is not supported. Edit script to choose 'grib2' for 'outFormat'. Exiting... "
 fi
  
-if [ ! -d ${DOMAINPATH}/postprd ]; then
-  echo "ERROR: DOMAINPATH/postprd, '${DOMAINPATH}/postprd', does not exist. Exiting..."
+if [ ! -d ${POSTPRD_DIR} ]; then
+  echo "ERROR: POSTPRD_DIR, '${POSTPRD_DIR}', does not exist. Exiting..."
   exit 1
 fi
 
@@ -219,11 +225,11 @@ else
 fi
 
 # cd to working directory
-cd ${DOMAINPATH}/postprd
+cd ${POSTPRD_DIR}
 err1=$?
 if test "$err1" -ne 0; then
-    echo "ERROR: Could not 'cd' to working directory. Did you create directory: '${DOMAINPATH}/postprd'?  \
-    Does '${DOMAINPATH}' exist?  Exiting... "
+    echo "ERROR: Could not 'cd' to working directory. Did you create directory: '${POSTPRD_DIR}'?  \
+    Does '${POSTPRD_DIR}' exist?  Exiting... "
     exit 1
 fi
 
@@ -241,11 +247,10 @@ fi
 
 # Link microphysics tables - code will use based on mp_physics option
 # found in data
-ln -fs ${UPP_HOME}/parm/nam_micro_lookup.dat .
-ln -fs ${UPP_HOME}/parm/hires_micro_lookup.dat .
+ln -fs ${UPP_HOME}/fix/nam_micro_lookup.dat .
+ln -fs ${UPP_HOME}/fix/hires_micro_lookup.dat .
 
 # link coefficients for crtm2 (simulated synthetic satellites)
-CRTMDIR=${UPP_HOME}/crtm/fix
 ln -fs $CRTMDIR/EmisCoeff/IR_Water/Big_Endian/Nalli.IRwater.EmisCoeff.bin           ./
 ln -fs $CRTMDIR/EmisCoeff/MW_Water/Big_Endian/FASTEM4.MWwater.EmisCoeff.bin           ./
 ln -fs $CRTMDIR/EmisCoeff/MW_Water/Big_Endian/FASTEM5.MWwater.EmisCoeff.bin           ./
