@@ -23,7 +23,7 @@ help(){
 # Parse command line options
 #----------------------------------------------------------------------
 
-while getopts ":c:hm:v" opt;
+while getopts "c:hm:v" opt;
 do
   case $opt in
     c) COMPILER=$( echo ${OPTARG} | tr '[:upper:]' '[:lower:]' )
@@ -101,15 +101,15 @@ export incrementhr=03
 # Set run command: 
 
 # Single processor  command example
-#export RUN_COMMAND="${POSTEXEC}/upp.x "
+export RUN_COMMAND="${POSTEXEC}/upp.x "
 
 # Parallel command examples:
-export RUN_COMMAND="mpirun -np 1 ${POSTEXEC}/upp.x "
+# export RUN_COMMAND="mpirun -np 1 ${POSTEXEC}/upp.x "
 #export RUN_COMMAND="mpirun.lsf ${POSTEXEC}/upp.x "
 #export RUN_COMMAND="mpiexec_mpt ${POSTEXEC}/upp.x "
 
-# The number of subdomains in the x-direction for 2d decomposition
-export numx=2
+# The number of subdomains in the x-direction (set to >=2 for 2d decomposition)
+export numx=1
 
 # Shouldn't need to edit these.
 # tmmark is a variable used as the file extension of the output
@@ -142,7 +142,6 @@ fi
 if [[ ${MACHINE} != "hera" && ${MACHINE} != "hercules" && ${MACHINE} != "orion" && ${MACHINE} != "ursa" ]]; then
   echo "WARNING: Running on an unsupported platform! Check that all required modules are loaded."
 fi
-
 
 if [ ! -d ${POSTEXEC} ]; then
   echo "ERROR: POSTEXEC, '${POSTEXEC}', does not exist"
@@ -216,6 +215,7 @@ if [[ ! ${MACHINE} || ! ${COMPILER} ]]; then
   module load upp_common
 else
   module load ${MACHINE}_${COMPILER}
+  echo "${MACHINE}_${COMPILER} modulefile loaded"
 fi
 
 # cd to working directory
@@ -255,30 +255,10 @@ ln -fs $CRTMDIR/EmisCoeff/IR_Snow/SEcategory/Big_Endian/NPOESS.IRsnow.EmisCoeff.
 ln -fs $CRTMDIR/EmisCoeff/IR_Ice/SEcategory/Big_Endian/NPOESS.IRice.EmisCoeff.bin           ./
 ln -fs $CRTMDIR/AerosolCoeff/Big_Endian/AerosolCoeff.bin     ./
 ln -fs $CRTMDIR/CloudCoeff/Big_Endian/CloudCoeff.bin         ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/imgr_g11.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/imgr_g11.TauCoeff.bin    ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/imgr_g12.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/imgr_g12.TauCoeff.bin    ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/imgr_g13.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/imgr_g13.TauCoeff.bin    ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/imgr_g15.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/imgr_g15.TauCoeff.bin    ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/imgr_mt1r.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/imgr_mt1r.TauCoeff.bin    
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/imgr_mt2.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/imgr_mt2.TauCoeff.bin    
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/imgr_insat3d.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/imgr_insat3d.TauCoeff.bin    
 ln -fs $CRTMDIR/SpcCoeff/Big_Endian/amsre_aqua.SpcCoeff.bin  ./
 ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/amsre_aqua.TauCoeff.bin  ./
 ln -fs $CRTMDIR/SpcCoeff/Big_Endian/tmi_trmm.SpcCoeff.bin    ./
 ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/tmi_trmm.TauCoeff.bin    ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/ssmi_f13.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmi_f13.TauCoeff.bin    ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/ssmi_f14.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmi_f14.TauCoeff.bin    ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/ssmi_f15.SpcCoeff.bin    ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmi_f15.TauCoeff.bin    ./
 ln -fs $CRTMDIR/SpcCoeff/Big_Endian/ssmis_f16.SpcCoeff.bin   ./
 ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmis_f16.TauCoeff.bin   ./
 ln -fs $CRTMDIR/SpcCoeff/Big_Endian/ssmis_f17.SpcCoeff.bin   ./
@@ -288,10 +268,7 @@ ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmis_f18.TauCoeff.bin   ./
 ln -fs $CRTMDIR/SpcCoeff/Big_Endian/ssmis_f19.SpcCoeff.bin   ./
 ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmis_f19.TauCoeff.bin   ./
 ln -fs $CRTMDIR/SpcCoeff/Big_Endian/ssmis_f20.SpcCoeff.bin   ./
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmis_f20.TauCoeff.bin   ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/seviri_m10.SpcCoeff.bin   ./   
-ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/seviri_m10.TauCoeff.bin   ./
-ln -fs $CRTMDIR/SpcCoeff/Big_Endian/v.seviri_m10.SpcCoeff.bin   ./   
+ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ssmis_f20.TauCoeff.bin   ./  
 ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/abi_gr.TauCoeff.bin   ./
 ln -fs $CRTMDIR/SpcCoeff/Big_Endian/abi_gr.SpcCoeff.bin   ./
 ln -fs $CRTMDIR/TauCoeff/ODPS/Big_Endian/ahi_himawari8.TauCoeff.bin   ./
@@ -330,8 +307,8 @@ echo 'DATE' $NEWDATE
 # Create model file name (inFileName)
 if [ ${model} == "GFS" ]; then
    if [ ${inFormat} == "netcdfpara" ]; then
-      inFileName=${modelDataPath}/gfs.t00z.atmf${fhour}.nc
-      flxFileName=${modelDataPath}/gfs.t00z.sfcf${fhour}.nc
+      inFileName=${modelDataPath}/atmf${fhour}.nc
+      flxFileName=${modelDataPath}/sfcf${fhour}.nc
    fi
 elif [ ${model} == "LAM" ]; then
    if [ ${inFormat} == "netcdfpara" ]; then
