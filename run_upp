@@ -7,40 +7,6 @@
 #
 #--------------------------------------------------------
 
-help(){
-  set +x # Silence excess printouts
-  echo
-  echo "Usage: $0 -c <compiler> | -m <machine>"
-  echo
-  echo "  -c  Set compiler: intel | intelllvm"
-  echo "  -h  Show this help"
-  echo "  -m  Set machine: hera | hercules | orion | ursa"
-  echo "  -v  verbose output"
-  echo
-}
-
-#----------------------------------------------------------------------
-# Parse command line options
-#----------------------------------------------------------------------
-
-while getopts "c:hm:v" opt;
-do
-  case $opt in
-    c) COMPILER=$( echo ${OPTARG} | tr '[:upper:]' '[:lower:]' )
-       echo "Compiler: ${COMPILER}" ;;
-    m) MACHINE=$( echo ${OPTARG} | tr '[:upper:]' '[:lower:]' ) 
-       echo "Machine: ${MACHINE}" ;;
-    h) help
-       exit ;;
-    v) set -x ;;
-    :) echo "Error: Required argument not provided." 
-       help 
-       exit 1 ;;
-    \?) echo "Error: invalid option -${OPTARG}. Exiting..."
-        exit 1 ;;
-  esac
-done
-
 #----------------------------------------------------------------------------------
 #--- USER EDIT DESCIPTIONS --------------------------------------------------------
 # See UPP User's Guide for more information
@@ -81,10 +47,16 @@ done
 export TOP_DIR=/home/username
 export POSTPRD_DIR=${TOP_DIR}/postprd
 export UPP_HOME=${TOP_DIR}/UPP
-export POSTEXEC=${UPP_HOME}/tests/install/bin
+export POSTEXEC=${UPP_HOME}/exec
 export modelDataPath=/path/to/model/data
 export txtCntrlFile=${UPP_HOME}/parm/postxconfig-NT-GFS.txt
 export CRTMDIR=${UPP_HOME}/crtm/fix
+
+# Set date/time information
+export startdate=2020020400
+export fhr=00
+export lastfhr=06
+export incrementhr=03
 
 # Specify model ("GFS" or "LAM" in upper case)
 export model="GFS"
@@ -93,15 +65,9 @@ export model="GFS"
 export inFormat="netcdfpara"
 export outFormat="grib2"
 
-# Set date/time information
-export startdate=2020020400
-export fhr=00
-export lastfhr=06
-export incrementhr=03
-
 # Set run command: 
 
-# Single processor  command example
+# Single processor command example
 export RUN_COMMAND="${POSTEXEC}/upp.x "
 
 # On HPCs with Slurm, the following command may be more successful:
@@ -128,6 +94,44 @@ export MP_LABELIO=yes
 #----------------------------------------------------------------------
 #--- END USER EDIT ----------------------------------------------------
 #----------------------------------------------------------------------
+
+#----------------------------------------------------------------------
+# Help function
+#----------------------------------------------------------------------
+
+help(){
+  set +x # Silence excess printouts
+  echo
+  echo "Usage: $0 -c <compiler> | -m <machine>"
+  echo
+  echo "  -c  Set compiler: intel | intelllvm"
+  echo "  -h  Show this help"
+  echo "  -m  Set machine: hera | hercules | orion | ursa"
+  echo "  -v  verbose output"
+  echo
+}
+
+#----------------------------------------------------------------------
+# Parse command line options
+#----------------------------------------------------------------------
+
+while getopts "c:hm:v" opt;
+do
+  case $opt in
+    c) COMPILER=$( echo ${OPTARG} | tr '[:upper:]' '[:lower:]' )
+       echo "Compiler: ${COMPILER}" ;;
+    m) MACHINE=$( echo ${OPTARG} | tr '[:upper:]' '[:lower:]' ) 
+       echo "Machine: ${MACHINE}" ;;
+    h) help
+       exit ;;
+    v) set -x ;;
+    :) echo "Error: Required argument not provided." 
+       help 
+       exit 1 ;;
+    \?) echo "Error: invalid option -${OPTARG}. Exiting..."
+        exit 1 ;;
+  esac
+done
 
 #----------------------------------------------------------------------
 # Shouldn't need to edit below unless something goes wrong or debugging
