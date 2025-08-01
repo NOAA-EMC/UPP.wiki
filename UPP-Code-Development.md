@@ -100,6 +100,20 @@ Typically, changes incorporated directly into the `release/public*` branches wil
 Please see the UPP User's Guide chapter on [Adding a New Variable](https://upp.readthedocs.io/en/develop/CustomizingTheUPP/AddNewVariable.html) for instructions.
 Requests for help with adding new variables can be posted on the [UPP GitHub Discussions forum](https://github.com/NOAA-EMC/UPP/discussions/categories/q-a) in the Q&A section. 
 
+Note that on Ursa, the usual process for generating a new/updated `postxconfig*.txt` file is slightly different due to a missing XML module (see [Issue #1250](https://github.com/NOAA-EMC/UPP/issues/1250)). The following workaround has been developed: 
+```
+/home/Innocent.Souopgui/utilities/perl_venv_create.sh perl_venv
+source perl_venv/bin/activate
+cpanm XML::LibXML
+cd /path/to/UPP
+cd parm
+```
+From here, users can use the same commands that are listed in the [documentation](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/InputsOutputs.html#creating-the-flat-text-file), e.g.:
+```
+xmllint --noout --schema EMC_POST_CTRL_Schema.xsd postcntrl.xml
+/usr/bin/perl PostXMLPreprocessor.pl your_user_defined_xml post_avblflds.xml your_user_defined_flat
+```
+
 # Testing Your Changes
 
 To run the full regression test (RT) suite in preparation for opening a pull request (PR):
