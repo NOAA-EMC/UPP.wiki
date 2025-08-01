@@ -86,10 +86,6 @@ export RUN_COMMAND="${POSTEXEC}/upp.x "
 export numx=1
 
 # Shouldn't need to edit these.
-# tmmark is a variable used as the file extension of the output
-# filename .GrbF is used if this variable is not set
-# COMSP is a variable used as the initial string of the output filename
-export tmmark=tm00
 export MP_SHARED_MEMORY=yes
 export MP_LABELIO=yes
 
@@ -394,7 +390,6 @@ fi
 #-----------------------------------------------------------------------
 
 #----------------------------------------------------------------------
-# There are two environment variables tmmark and COMSP
 # RUN the upp.x executable. 
 #----------------------------------------------------------------------
 
@@ -407,8 +402,8 @@ fi
 if [[ ${model} == "GFS" ]]; then
    cp ${modelDataPath}/GFSPRS.GrbF${fhr} GFSPRS.${fhour}
 elif [ ${model} == "LAM" ]; then
-   cp ${modelDataPath}/NATLEV${fhr}.tm00 NATLEV.${fhour}
-   cp ${modelDataPath}/PRSLEV${fhr}.tm00 PRSLEV.${fhour}
+   cp ${modelDataPath}/NATLEV.GrbF${fhr} NATLEV.${fhour}
+   cp ${modelDataPath}/PRSLEV.GrbF${fhr} PRSLEV.${fhour}
 fi
 
 #
