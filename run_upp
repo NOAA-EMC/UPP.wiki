@@ -3,11 +3,11 @@
 
 set -eo pipefail
 
-#--------------------------------------------------------
+#----------------------------------------------------------------------------------
 #
 # This script runs the stand-alone community version of UPP
 #
-#--------------------------------------------------------
+#----------------------------------------------------------------------------------
 
 #----------------------------------------------------------------------------------
 #--- USER EDIT DESCIPTIONS --------------------------------------------------------
@@ -146,6 +146,9 @@ if [[ ! ${COMPILER} ]]; then
   exit 1
 elif [[ ${COMPILER} != "intel" && ${COMPILER} != "intelllvm" ]]; then
   echo 'ERROR: Compiler choices are "intel" or "intelllvm"'
+  exit 1
+elif [[ ${COMPILER} = "intelllvm" ]] && [[ ${MACHINE} = "orion" || ${MACHINE} = "hercules" ]]; then
+  echo 'ERROR: Intel LLVM compilers are not yet supported on Orion and Hercules. Could not load appropriate modulefiles.'
   exit 1
 fi
 
@@ -403,7 +406,7 @@ fi
 
 if [[ ${model} == "GFS" ]]; then
    cp ${modelDataPath}/GFSPRS.GrbF${fhr} GFSPRS.${fhour}
-elif [ ${model} == "LAM" ]; then
+elif [[ ${model} == "LAM" ]]; then
    cp ${modelDataPath}/NATLEV.GrbF${fhr} NATLEV.${fhour}
    cp ${modelDataPath}/PRSLEV.GrbF${fhr} PRSLEV.${fhour}
 fi
