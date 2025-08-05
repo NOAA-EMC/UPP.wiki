@@ -72,13 +72,15 @@ export outFormat="grib2"
 # Single processor command example
 export RUN_COMMAND="${POSTEXEC}/upp.x "
 
+# Parallel command examples:
 # On HPCs with Slurm, the following command may be more successful:
 # Change the <account_name> to an account where you can charge computational resources. 
 # "-n 4" can be changed to a different number of tasks. 
-# export RUN_COMMAND="srun -A <account_name> -n 4 ${POSTEXEC}/upp.x "
 
-# Parallel command examples:
-# export RUN_COMMAND="mpirun -np 1 ${POSTEXEC}/upp.x "
+#export RUN_COMMAND="srun -A <account_name> -n 4 ${POSTEXEC}/upp.x "
+
+# Other examples:
+#export RUN_COMMAND="mpirun -np 1 ${POSTEXEC}/upp.x "
 #export RUN_COMMAND="mpirun.lsf ${POSTEXEC}/upp.x "
 #export RUN_COMMAND="mpiexec_mpt ${POSTEXEC}/upp.x "
 
@@ -254,7 +256,7 @@ fi
 ln -fs ${UPP_HOME}/fix/nam_micro_lookup.dat .
 ln -fs ${UPP_HOME}/fix/hires_micro_lookup.dat .
 
-# link coefficients for crtm2 (simulated synthetic satellites)
+# link coefficients for crtm2 (simulated synthetic satellites) -- required for LAM implementation
 ln -fs $CRTMDIR/EmisCoeff/IR_Water/Big_Endian/Nalli.IRwater.EmisCoeff.bin           ./
 ln -fs $CRTMDIR/EmisCoeff/MW_Water/Big_Endian/FASTEM4.MWwater.EmisCoeff.bin           ./
 ln -fs $CRTMDIR/EmisCoeff/MW_Water/Big_Endian/FASTEM5.MWwater.EmisCoeff.bin           ./
