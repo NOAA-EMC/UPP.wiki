@@ -63,10 +63,6 @@ export incrementhr=03
 # Specify model ("GFS" or "LAM" in upper case)
 export model="GFS"
 
-# Set input format from model and ouput format from UPP
-export inFormat="netcdfpara"
-export outFormat="grib2"
-
 # Set run command: 
 
 # Single processor command example
@@ -136,6 +132,11 @@ done
 #----------------------------------------------------------------------
 # Shouldn't need to edit below unless something goes wrong or debugging
 #----------------------------------------------------------------------
+
+# Set input format from model and ouput format from the UPP -- previously in the user edit section, 
+# but these are currently the only options available.
+export inFormat="netcdfpara"
+export outFormat="grib2"
 
 #----------------------------------------------------------------------
 # Do some checks for directory/executable existence, user input, etc.
