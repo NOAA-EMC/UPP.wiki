@@ -16,6 +16,7 @@ Building and running UPP v11.0.0 has been tested and is supported on the followi
 - Hera
 - Orion
 - Hercules
+- Ursa
 
 Currently, UPP code managers explicitly support the following platforms:
 
@@ -24,6 +25,7 @@ Level 1 | Level 2 | Level 3 | Level 4
 Hera    | None    | Gaea    | Derecho
 Orion   |         | Jet     | 
 Hercules |        |         |
+Ursa    |        |         |
 WCOSS2* |        |         |
 
 \* EMC performs testing on WCOSS2 to ensure operational readiness; however, no community support is available on this machine.
