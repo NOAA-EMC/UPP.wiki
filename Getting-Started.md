@@ -13,7 +13,6 @@ The UPP should be able to run on any UNIX-based platform (e.g., Mac, Linux) that
 ### Supported Systems
 
 Building and running UPP v11.0.0 has been tested and is supported on the following pre-configured platforms:
-- Hera
 - Orion
 - Hercules
 - Ursa
@@ -22,17 +21,15 @@ Currently, UPP code managers explicitly support the following platforms:
 
 Level 1 | Level 2 | Level 3 | Level 4
 --------|---------|---------|---------
-Hera    | None    | Gaea    | Derecho
-Orion   |         | Jet     | 
-Hercules |        |         |
-Ursa    |        |         |
-WCOSS2* |        |         |
+Orion    | None    | GaeaC6    | Derecho
+Hercules |         | Jet     | 
+Ursa     |        |         |
+WCOSS2*  |        |         |
 
 \* EMC performs testing on WCOSS2 to ensure operational readiness; however, no community support is available on this machine.
 
 Notes: 
-- Support for Cheyenne (end of life: December 31, 2023) has been deprecated. 
-- Eventually, Gaea, Jet, and Derecho are slated to become Level 1 systems. However, this transition is in progress.  
+- Eventually, GaeaC6, Jet, and Derecho are slated to become Level 1 systems. However, this transition is in progress.  
 - UPP code managers do not have access to S4 and can provide only limited support. However, there are active developers on S4 who have contributed a modulefile for use on that system.  
 
 ## Prerequisite Libraries
