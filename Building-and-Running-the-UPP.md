@@ -21,15 +21,15 @@ Below are a few examples of itags used for running different applications. Pleas
 * itag for processing RRFS 
 ```
 &model_inputs
-fileName='/u/Wen.Meng/noscrubd/ncep_post/post_regression_test_new/data_in/dynf006.nc'
+fileName='$homedir/data_in/rrfs/dynf${fhr}.nc'
 IOFORM='netcdf'
 grib='grib2'
-DateStr='2019-06-20_06:00:00'
+DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
 MODELNAME='FV3R'
-fileNameFlux='/u/Wen.Meng/noscrubd/ncep_post/post_regression_test_new/data_in/phyf006.nc'
+fileNameFlux='$homedir/data_in/rrfs/phyf${fhr}.nc'
 /
 &NAMPGB
-KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,30.,20.,10.,7.,5.,3.,2.,1.,
+KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,30.,20.,10.,7.,5.,3.,2.,1.,slrutah_on=.true.,
 /
 ```
 * itag for processing HAFS
@@ -38,7 +38,7 @@ KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.
 fileName='$homedir/data_in/hafs/atmf${fhr}.nc'
 IOFORM='netcdf'
 grib='grib2'
-DateStr='2022-09-28_00:00:00'
+DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
 MODELNAME='FV3R'
 fileNameFlux='$homedir/data_in/hafs/sfcf${fhr}.nc'
 /
@@ -49,29 +49,42 @@ KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.
 * itag for processing 3DRTMA
 ```
 &model_inputs
-fileName='$homedir/data_in/3drtma/dynf${fhr}.nc'
+fileName='$homedir/data_in/3drtma/rtma3d.t${HH}z.wrf_inout.nc'
 IOFORM='netcdf'
 grib='grib2'
-DateStr='2023-04-04_00:00:00'
-MODELNAME='FV3R'
+DateStr='${YY}-${MM}-${DD}_${HH}:${min}:00'
+MODELNAME='RAPR'
 SUBMODELNAME='RTMA'
-fileNameFlux='$homedir/data_in/3drtma/phyf${fhr}.nc'
 /
 &NAMPGB
-KPO=47,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,55@@@   
-/        
+KPO=47,PO=2.,5.,7.,10.,20.,30.,50.,70.,75.,100.,125.,150.,175.,200.,225.,250.,275.,300.,325.,350.,375.,400.,425.,450.,475.,500.,525.,550.,575.,600.,625.,650.,675.,700.,725.,750.,775.,800.,825.,850.,875.,900.,925.,950.,975.,1000.,1013.2,
+/    
 ```
-* itag for processing GFS/GEFS
+* itag for processing GFS
 ```
 &model_inputs
 fileName='$homedir/data_in/gfs/gfs.t${cyc}z.atmf${fhr}.nc'
-IOFORM='netcdfpara'
+IOFORM='netcdf'
 grib='grib2'
-DateStr='2021-02-16_06:00:00'
+DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
 MODELNAME='GFS'
 fileNameFlux='$homedir/data_in/gfs/gfs.t${cyc}z.sfcf${fhr}.nc'
 /
 &NAMPGB
 KPO=57,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,40.,30.,20.,15.,10.,7.,5.,3.,2.,1.,0.7,0.4,0.2,0.1,0.07,0.04,0.02,0.01,rdaod=.true.,
+/
+```
+* itag for processing GEFSv13
+```
+&model_inputs
+fileName='$homedir/data_in/gefsv13/gefs.t${cyc}z.atmf${fhr}.nc'
+IOFORM='netcdf'
+grib='grib2'
+DateStr='${YY}-${MM}-${DD}_${HH}:00:00'
+MODELNAME='FV3R'
+fileNameFlux='$homedir/data_in/gefsv13/gefs.t${cyc}z.sfcf${fhr}.nc'
+/
+&NAMPGB
+KPO=50,PO=1000.,975.,950.,925.,900.,875.,850.,825.,800.,775.,750.,725.,700.,675.,650.,625.,600.,575.,550.,525.,500.,475.,450.,425.,400.,375.,350.,325.,300.,275.,250.,225.,200.,175.,150.,125.,100.,70.,50.,40.,30.,20.,15.,10.,7.,5.,3.,2.,1.,0.4,
 /
 ```
