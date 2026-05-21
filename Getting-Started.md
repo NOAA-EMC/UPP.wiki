@@ -42,10 +42,9 @@ Library name | source       | version
 bacio | https://github.com/NOAA-EMC/NCEPLIBS-bacio | 2.4.1 | 
 g2 | https://github.com/NOAA-EMC/NCEPLIBS-g2 | 3.5.1 |
 g2tmpl | https://github.com/NOAA-EMC/NCEPLIBS-g2tmpl | 1.13.0 |
-IP | https://github.com/NOAA-EMC/NCEPLIBS-ip | 4.3.0 |
+IP | https://github.com/NOAA-EMC/NCEPLIBS-ip | 5.1.0 |
 nemsio | https://github.com/NOAA-EMC/NCEPLIBS-nemsio | 2.5.4 |
-sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.3.2 |
-SP | https://github.com/NOAA-EMC/NCEPLIBS-sp | 2.5.0 |
+sigio | https://github.com/NOAA-EMC/NCEPLIBS-sigio | 2.3.3 |
 w3emc | https://github.com/NOAA-EMC/NCEPLIBS-w3emc | 2.10.0 |
 wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.2.0 |
 
@@ -54,7 +53,7 @@ wrfio | https://github.com/NOAA-EMC/NCEPLIBS-wrf_io | 1.2.0 |
 Library name | source       | version| 
 ------------ | -------------|--------
 crtm | https://github.com/NOAA-EMC/EMC_crtm | 2.4.0.1
-HDF5-parallel | https://support.hdfgroup.org/downloads/index.html | 1.14.0
+HDF5-parallel | https://support.hdfgroup.org/downloads/index.html | 1.14.3
 jasper | https://github.com/mdadams/jasper | 2.0.32
 libpng | http://www.libpng.org/pub/png/libpng.html | 1.6.37
 netcdf-c | https://downloads.unidata.ucar.edu/netcdf/ | 4.9.2
