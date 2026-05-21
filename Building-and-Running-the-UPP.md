@@ -3,7 +3,7 @@
 UPP users can check out the `develop` branch or any release branch and build the UPP executable on WCOSS2 and [other supported systems](https://github.com/NOAA-EMC/UPP/wiki/Getting-Started#levels-of-support) (e.g., Ursa, Orion) by running:
 ```
 > git clone -b name-of-branch https://github.com/NOAA-EMC/UPP.git
-> cd tests
+> cd UPP/tests
 > ./compile_upp.sh
 ```
 Users should replace `name-of-branch` in the `clone` command with the name of an actual branch or tag (e.g., `develop`, `upp_v11.0.0`). 
