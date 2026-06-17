@@ -118,6 +118,12 @@ xmllint --noout --schema EMC_POST_CTRL_Schema.xsd your_user_defined_xml
 
 # Testing Your Changes
 
+Unit tests help verify that individual UPP routines behave as expected and continue to produce correct results as the code evolves. They are an important safeguard against regressions, especially when existing routines are modified without an intended change in output. New code should be written so that it can be fully tested with the expectation that the test achieves 100% line coverage and branch coverage for the routine being tested. A good unit test has full coverage of every condition it calls, is reliable and self contained, fully covers all failure messages and is written for the intent of testing with detailed code purposes being commented in. 
+
+
+The fully detailed documentation for more on unit testing (updating a test, adding to UPP, running in CI and more) can be found in the [Unit Tests](https://upp.readthedocs.io/en/develop/BuildingRunningTesting/UnitTests.html) section of the User Guide. 
+
+
 To run the full regression test (RT) suite in preparation for opening a pull request (PR):
 
 1. Navigate to the local clone of your UPP fork containing the changes you would like to introduce, and run the included RT script within `/ci`:
