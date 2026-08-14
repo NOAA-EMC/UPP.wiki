@@ -10,10 +10,10 @@
 
 # Code Managers
 * NCEP production suite implementation branches - **develop**, **master**, release/gefs(gfs)*:  
-  Wen Meng (Wen.Meng@noaa.gov), Benjamin Blake, (benjamin.blake@noaa.gov), Christopher Hill (christopher.m.hill@noaa.gov)
+  Wen Meng (Wen.Meng@noaa.gov), Benjamin Blake, (benjamin.blake@noaa.gov)
 * UFS release branch - **release/public-v***:  
   Gillian Petro (gillian.petro@noaa.gov), Wen Meng(Wen.Meng@noaa.gov)
-* HWRF implementation branch - **HWRF**:  
+* HAFS implementation branch - **hafs**:  
   Zhan Zhang (zhan.zhang@noaa.gov), Bin Liu (Bin.Liu@noaa.gov)
 
 
